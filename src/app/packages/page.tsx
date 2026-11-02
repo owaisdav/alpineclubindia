@@ -5,43 +5,30 @@ import { packagesData } from "@/data/packages";
 import { site } from "@/data/site";
 
 export const metadata: Metadata = {
-  title: "Deals & Packages | Guided Himalayan Skiing & Trekking | Alpine Club India",
+  title: { absolute: "Himalayan Ski & Trekking Packages | Alpine Club India" },
   description:
-    "Explore fully guided Gulmarg ski packages, epic Ladakh summer traverses, and iconic Kashmir & Sikkim trekking expeditions with Alpine Club India.",
-  keywords: [
-    "Himalayan tour packages",
-    "Gulmarg ski packages",
-    "Kashmir Great Lakes trek package",
-    "Chadar trek package",
-    "Ladakh trekking tours",
-    "Goechala trek package",
-    "Markha valley trek cost",
-    "Gulmarg ski guiding cost",
-    "guided ski tours India",
-    "Himalayan trekking expeditions",
-    "Alpine Club India packages",
-  ],
+    "Explore fully guided Gulmarg ski packages, epic Ladakh summer traverses, and iconic Kashmir and Sikkim trekking expeditions with Alpine Club India.",
   alternates: { canonical: "/packages" },
   openGraph: {
-    title: "Deals & Packages | Alpine Club India",
+    title: "Himalayan Ski & Trekking Packages | Alpine Club India",
     description:
-      "Handcrafted ski packages, summer high-altitude traverses, and classic Himalayan treks with certified mountain guides.",
+      "Explore fully guided Gulmarg ski packages, epic Ladakh summer traverses, and iconic Kashmir and Sikkim trekking expeditions with Alpine Club India.",
     url: "/packages",
     images: [
       {
-        url: `${site.url}/images/hero/gulmarg-hero.jpg`,
-        width: 1200,
-        height: 630,
+        url: `${site.url}/images/hero/home-page-image.jpeg`,
+        width: 1600,
+        height: 900,
         alt: "Alpine Club India Deals & Packages",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Deals & Packages | Alpine Club India",
+    title: "Himalayan Ski & Trekking Packages | Alpine Club India",
     description:
-      "Handcrafted ski packages, summer high-altitude traverses, and classic Himalayan treks with certified mountain guides.",
-    images: [`${site.url}/images/hero/gulmarg-hero.jpg`],
+      "Explore fully guided Gulmarg ski packages, epic Ladakh summer traverses, and iconic Kashmir and Sikkim trekking expeditions with Alpine Club India.",
+    images: [`${site.url}/images/hero/home-page-image.jpeg`],
   },
 };
 
@@ -69,7 +56,7 @@ export default function PackagesPage() {
   };
 
   return (
-    <main className="min-h-screen bg-neutral-50/50">
+    <div className="min-h-screen bg-neutral-50/50">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
@@ -90,6 +77,6 @@ export default function PackagesPage() {
       <section className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
         <PackagesExplorer />
       </section>
-    </main>
+    </div>
   );
 }

@@ -23,7 +23,7 @@ export default function ErrorPage({
   }, [error]);
 
   return (
-    <main className="min-h-[80vh] flex items-center justify-center bg-neutral-50/50 py-16 sm:py-24 px-5 sm:px-6">
+    <div className="min-h-[80vh] flex items-center justify-center bg-neutral-50/50 py-16 sm:py-24 px-5 sm:px-6">
       <div className="mx-auto max-w-2xl text-center">
         {/* Warning Icon Badge */}
         <div className="mx-auto flex h-20 w-20 items-center justify-center rounded-3xl bg-amber-500/10 text-amber-600 shadow-xs">
@@ -140,6 +140,6 @@ export default function ErrorPage({
           </div>
         </div>
       </div>
-    </main>
+    </div>
   );
 }

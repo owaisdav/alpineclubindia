@@ -6,16 +6,25 @@ import { LastMinuteTripForm } from "@/components/forms/last-minute-trip-form";
 import { site } from "@/data/site";
 
 export const metadata: Metadata = {
-  title: "Last Minute Tours | Ready. Set. Explore! | Alpine Club India",
+  title: "Last Minute Tours | Spontaneous Trips",
   description:
-    "We know these days it is not always possible to book your next adventure months in advance. Spontaneous last-minute departures with certified local mountain guides.",
+    "Book spontaneous last-minute departures in Gulmarg, Kashmir, and Ladakh with certified local mountain guides. 24/7 mountain desk response.",
   alternates: { canonical: "/last-minute-trip" },
   openGraph: {
-    title: "Last Minute Tours | Alpine Club India",
+    title: "Last Minute Tours | Spontaneous Trips",
     description:
-      "Ready. Set. Explore! Grab your gear and chase the extraordinary with certified local Himalayan mountain guides.",
+      "Book spontaneous last-minute departures in Gulmarg, Kashmir, and Ladakh with certified local mountain guides. 24/7 mountain desk response.",
     url: "/last-minute-trip",
   },
+};
+
+const breadcrumbJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Home", item: `${site.url}/` },
+    { "@type": "ListItem", position: 2, name: "Last Minute Tours", item: `${site.url}/last-minute-trip` },
+  ],
 };
 
 export default function LastMinuteTripPage() {
@@ -25,6 +34,10 @@ export default function LastMinuteTripPage() {
 
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
+      />
       <PageHeader
         title="Last Minute Tours"
         subtitle="“Ready. Set. Explore!” Grab your gear and chase the extraordinary."

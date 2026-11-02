@@ -3,9 +3,10 @@ import Link from "next/link";
 import { ArrowLeft, ShieldCheck, Printer, FileText, CheckCircle2 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy | Alpine Club India",
+  title: "Privacy Policy | Client Data Safety",
   description:
-    "Official Privacy Policy of Alpine Club India. Learn how we handle your personal data, high-altitude expedition medical disclosures, and permit identity records.",
+    "Official Privacy Policy of Alpine Club India. Learn how we handle your personal data, high-altitude expedition medical disclosures, and permit records.",
+  alternates: { canonical: "/privacy-policy" },
 };
 
 export default function PrivacyPolicyPage() {
@@ -13,7 +14,7 @@ export default function PrivacyPolicyPage() {
   const docRef = "ACI-LEGAL-PRIV-2026-V2";
 
   return (
-    <main className="min-h-screen bg-neutral-100 text-neutral-900 pt-28 pb-20">
+    <div className="min-h-screen bg-neutral-100 text-neutral-900 pt-28 pb-20">
       {/* Top Document Meta Bar */}
       <div className="max-w-4xl mx-auto px-4 sm:px-6 mb-6">
         <div className="flex flex-wrap items-center justify-between gap-4 py-3 px-5 bg-white border border-neutral-200 rounded-xl shadow-xs">
@@ -182,6 +183,6 @@ export default function PrivacyPolicyPage() {
 
         </div>
       </article>
-    </main>
+    </div>
   );
 }

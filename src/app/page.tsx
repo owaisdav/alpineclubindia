@@ -14,43 +14,30 @@ import { RatingStars } from "@/components/shared/rating-stars";
 import { site } from "@/data/site";
 
 export const metadata: Metadata = {
-  title: "Alpine Club India | Certified Mountain Guides, Gulmarg Skiing & Himalayan Expeditions",
+  title: { absolute: "Gulmarg Ski Packages & Himalayan Treks | Alpine Club India" },
   description:
-    "Private ski guiding on Gulmarg's Apharwat powder bowls, high-altitude trekking in Kashmir & Sikkim, and Trans-Himalayan expeditions led by certified local guides since 2012. Rated 5.0 on Google.",
-  keywords: [
-    "Alpine Club India",
-    "Gulmarg ski packages",
-    "Gulmarg ski guide",
-    "Kashmir trekking packages",
-    "Kashmir Great Lakes trek",
-    "Chadar trek",
-    "Ladakh expeditions",
-    "Gulmarg powder skiing",
-    "Himalayan mountaineering guides",
-    "Mount Apharwat ski tours",
-    "ski resorts in India",
-  ],
+    "Book certified mountain ski guides in Gulmarg, high-altitude treks in Kashmir and Ladakh, and customized Himalayan expeditions with Alpine Club India.",
   alternates: { canonical: "/" },
   openGraph: {
-    title: "Alpine Club India | Certified Mountain Guides, Gulmarg Skiing & Himalayan Expeditions",
+    title: "Gulmarg Ski Packages & Himalayan Treks | Alpine Club India",
     description:
-      "Private ski guiding on Gulmarg's Apharwat powder bowls, high-altitude trekking in Kashmir & Sikkim, and Trans-Himalayan expeditions led by certified local guides since 2012.",
+      "Book certified mountain ski guides in Gulmarg, high-altitude treks in Kashmir and Ladakh, and customized Himalayan expeditions with Alpine Club India.",
     url: "/",
     images: [
       {
-        url: "/images/hero/gulmarg-hero.jpg",
-        width: 1200,
-        height: 630,
+        url: `${site.url}/images/hero/home-page-image.jpeg`,
+        width: 1600,
+        height: 900,
         alt: "Alpine Club India Gulmarg Ski Guiding and Himalayan Treks",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Alpine Club India | Certified Mountain Guides & Skiing",
+    title: "Gulmarg Ski Packages & Himalayan Treks | Alpine Club India",
     description:
-      "Private ski guiding on Gulmarg's Apharwat powder bowls, high-altitude trekking in Kashmir & Sikkim.",
-    images: ["/images/hero/gulmarg-hero.jpg"],
+      "Book certified mountain ski guides in Gulmarg, high-altitude treks in Kashmir and Ladakh, and customized Himalayan expeditions with Alpine Club India.",
+    images: [`${site.url}/images/hero/home-page-image.jpeg`],
   },
 };
 

@@ -13,28 +13,10 @@ export const metadata: Metadata = {
   },
   description:
     "Official website of Alpine Club India. Certified mountain guides leading backcountry skiing in Gulmarg, curated Kashmir & Ladakh tours, and Himalayan trekking expeditions.",
-  keywords: [
-    "Alpine Club India",
-    "alpineclubindia.com",
-    "Gulmarg ski guides",
-    "Gulmarg ski resort",
-    "skiing in Gulmarg",
-    "Gulmarg Gondola",
-    "Kashmir tour packages",
-    "Kashmir travel agency",
-    "Ladakh tour",
-    "Ski resorts in India",
-    "Himalayas of India",
-    "Tiger ski guide Gulmarg",
-    "Imtiyaz Kumar",
-  ],
   authors: [{ name: site.legalName, url: site.url }],
   creator: site.legalName,
   publisher: site.legalName,
   formatDetection: { telephone: true, address: true, email: true },
-  alternates: {
-    canonical: "/",
-  },
   openGraph: {
     type: "website",
     locale: "en_IN",
@@ -105,53 +87,11 @@ const websiteJsonLd = {
   "@id": `${site.url}/#website`,
   url: `${site.url}/`,
   name: "Alpine Club India",
+  alternateName: site.alternateNames,
   description: site.description,
   publisher: {
     "@id": `${site.url}/#organization`,
   },
-  potentialAction: {
-    "@type": "SearchAction",
-    target: {
-      "@type": "EntryPoint",
-      urlTemplate: `${site.url}/packages?search={search_term_string}`,
-    },
-    "query-input": "required name=search_term_string",
-  },
-};
-
-const siteNavigationJsonLd = {
-  "@context": "https://schema.org",
-  "@type": "ItemList",
-  itemListElement: [
-    {
-      "@type": "SiteNavigationElement",
-      position: 1,
-      name: "Contact Us",
-      description: "Direct contact with our Gulmarg mountain office and local certified guides.",
-      url: `${site.url}/contact`,
-    },
-    {
-      "@type": "SiteNavigationElement",
-      position: 2,
-      name: "Deals & Packages",
-      description: "Fully guided Gulmarg ski packages, Kashmir valley tours, and Himalayan trekking.",
-      url: `${site.url}/packages`,
-    },
-    {
-      "@type": "SiteNavigationElement",
-      position: 3,
-      name: "Gulmarg Ski Resort",
-      description: "Complete guide to Mount Apharwat backcountry powder lines, gondola phases, and ski touring.",
-      url: `${site.url}/gulmarg-ski-resort`,
-    },
-    {
-      "@type": "SiteNavigationElement",
-      position: 4,
-      name: "Ski Resorts in India",
-      description: "Comprehensive guide to all major ski destinations in India.",
-      url: `${site.url}/ski-resorts-in-india`,
-    },
-  ],
 };
 
 const localBusinessJsonLd = {
@@ -159,6 +99,7 @@ const localBusinessJsonLd = {
   "@type": "TravelAgency",
   "@id": `${site.url}/#organization`,
   name: site.legalName,
+  alternateName: site.alternateNames,
   description: site.description,
   url: `${site.url}/`,
   telephone: site.phone,
@@ -191,12 +132,6 @@ const localBusinessJsonLd = {
     site.socials.facebook,
   ].filter((url: string) => Boolean(url) && url !== "#"),
   areaServed: ["Gulmarg", "Kashmir", "Ladakh", "Himalayas"],
-  aggregateRating: {
-    "@type": "AggregateRating",
-    ratingValue: site.stats.rating,
-    reviewCount: site.stats.reviewsCount,
-    bestRating: 5,
-  },
   hasOfferCatalog: {
     "@type": "OfferCatalog",
     name: "Himalayan Ski & Trekking Packages",
@@ -228,16 +163,10 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <head>
-        <meta name="google-site-verification" content="FPbZsQmUdvmjQzPFNSyT3-Z-GiLPu2o_RMH1T2fqcPo" />
         <meta name="geo.region" content="IN-JK" />
         <meta name="geo.placename" content="Gulmarg, Jammu and Kashmir" />
         <meta name="geo.position" content="34.0484;74.3805" />
         <meta name="ICBM" content="34.0484, 74.3805" />
-        <meta name="author" content="Alpine Club India" />
-        <meta name="coverage" content="Worldwide" />
-        <meta name="distribution" content="Global" />
-        <meta name="rating" content="General" />
-        <meta name="revisit-after" content="3 days" />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <link
@@ -261,10 +190,6 @@ export default function RootLayout({
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteJsonLd) }}
-        />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(siteNavigationJsonLd) }}
         />
         <script
           type="application/ld+json"

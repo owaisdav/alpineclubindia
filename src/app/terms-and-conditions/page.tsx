@@ -3,9 +3,10 @@ import Link from "next/link";
 import { ArrowLeft, ShieldAlert, CheckCircle2, FileText, AlertTriangle } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Terms and Conditions | Alpine Club India",
+  title: "Terms and Conditions | Trip Policies",
   description:
-    "Official Terms and Conditions, Mountaineering & Backcountry Ski Liability Waiver, Payment Schedules, Weather & Gondola Force Majeure Policies of Alpine Club India.",
+    "Official Terms and Conditions, Mountaineering & Backcountry Ski Liability Waiver, Payment Schedules, Weather & Gondola Force Majeure Policies.",
+  alternates: { canonical: "/terms-and-conditions" },
 };
 
 export default function TermsAndConditionsPage() {
@@ -13,7 +14,7 @@ export default function TermsAndConditionsPage() {
   const docRef = "ACI-LEGAL-TERMS-2026-V2";
 
   return (
-    <main className="min-h-screen bg-neutral-100 text-neutral-900 pt-28 pb-20">
+    <div className="min-h-screen bg-neutral-100 text-neutral-900 pt-28 pb-20">
       {/* Top Document Meta Bar */}
       <div className="max-w-4xl mx-auto px-4 sm:px-6 mb-6">
         <div className="flex flex-wrap items-center justify-between gap-4 py-3 px-5 bg-white border border-neutral-200 rounded-xl shadow-xs">
@@ -228,6 +229,6 @@ export default function TermsAndConditionsPage() {
 
         </div>
       </article>
-    </main>
+    </div>
   );
 }

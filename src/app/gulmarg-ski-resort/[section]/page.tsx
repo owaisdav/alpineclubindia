@@ -132,15 +132,33 @@ export async function generateMetadata({
     return { title: "Section Not Found" };
   }
 
+  const pageTitle = `${data.title} | Gulmarg`;
+  const sectionDescriptions: Record<string, string> = {
+    "about-gulmarg":
+      "Discover Gulmarg Ski Resort on Mt. Apharwat at 3,980m elevation. Experience the world's highest gondola, deep Himalayan powder, and guided ski tours.",
+    "backcountry-skiing":
+      "Explore legendary backcountry skiing on Mount Apharwat with certified local ski guides. Access untouched alpine powder bowls and high-altitude tree lines.",
+    "ski-touring":
+      "Embark on guided ski touring and splitboarding expeditions across the remote Himalayan backcountry of Gulmarg with Alpine Club India mountain guides.",
+    "ski-classes":
+      "Book private ski lessons and snowboard instruction in Gulmarg with certified local instructors. Learn on gentle nursery slopes or master deep powder.",
+  };
+
+  const pageDesc =
+    sectionDescriptions[section] ||
+    (data.subtitle.length >= 130 && data.subtitle.length <= 160
+      ? data.subtitle
+      : `${data.subtitle} Plan your trip with certified mountain guides at Alpine Club India.`);
+
   return {
-    title: `${data.title} | Gulmarg Ski Resort | Alpine Club India`,
-    description: data.subtitle,
+    title: pageTitle,
+    description: pageDesc,
     alternates: {
       canonical: `/gulmarg-ski-resort/${section}`,
     },
     openGraph: {
-      title: `${data.title} | Gulmarg Ski Resort`,
-      description: data.subtitle,
+      title: pageTitle,
+      description: pageDesc,
       url: `/gulmarg-ski-resort/${section}`,
       images: [{ url: data.heroImage }],
     },

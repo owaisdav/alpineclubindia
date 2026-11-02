@@ -133,13 +133,31 @@ export async function generateMetadata({
   const data = activityData[activity];
   if (!data) return { title: "Activity Not Found" };
 
+  const pageTitle = `${data.title} in the Himalayas`;
+  const activityDescriptions: Record<string, string> = {
+    trekking:
+      "Explore guided Himalayan trekking expeditions across Kashmir, Ladakh, and Sikkim with Alpine Club India. Discover high passes, alpine lakes, and remote trails.",
+    hiking:
+      "Discover scenic day hikes and alpine ridge walks across Kashmir and the Himalayas with local mountain guides. Book customized routes with Alpine Club India.",
+    "winter-hiking":
+      "Experience guided winter hiking and snowshoe treks through frozen pine forests and snow-covered valleys in Gulmarg and Kashmir with Alpine Club India.",
+    expeditions:
+      "Join trans-Himalayan overland expeditions and high-altitude mountain safaris across Ladakh and Kashmir with seasoned local guides at Alpine Club India.",
+  };
+
+  const pageDesc =
+    activityDescriptions[activity] ||
+    (data.subtitle.length >= 130 && data.subtitle.length <= 160
+      ? data.subtitle
+      : `${data.subtitle} Plan your Himalayan adventure with certified local guides at Alpine Club India.`);
+
   return {
-    title: `${data.title} in the Himalayas | Alpine Club India`,
-    description: data.subtitle,
+    title: pageTitle,
+    description: pageDesc,
     alternates: { canonical: `/activities/${activity}` },
     openGraph: {
-      title: `${data.title} | Alpine Club India`,
-      description: data.subtitle,
+      title: pageTitle,
+      description: pageDesc,
       url: `/activities/${activity}`,
       images: [{ url: data.heroImage }],
     },

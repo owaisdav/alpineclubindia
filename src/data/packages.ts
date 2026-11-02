@@ -7,6 +7,8 @@ export interface ItineraryDay {
 export interface PackageItem {
   slug: string;
   title: string;
+  seoTitle?: string;
+  seoDescription?: string;
   category: "ski-packages" | "summer-packages" | "trekking";
   categoryName: string;
   duration: string;
@@ -33,6 +35,8 @@ export const packagesData: PackageItem[] = [
   {
     slug: "fully-guided-10-days-ski-package",
     title: "Fully Guided 10 Days Ski Package",
+    seoTitle: "Gulmarg 10-Day Guided Ski Package",
+    seoDescription: "Book a 10-day guided ski package in Gulmarg with certified mountain guides, Apharwat powder bowls, hotel stays, and daily breakfast.",
     category: "ski-packages",
     categoryName: "Ski Packages",
     duration: "10 Days",
@@ -106,6 +110,8 @@ export const packagesData: PackageItem[] = [
   {
     slug: "fully-guided-1-week-ski-package",
     title: "Fully Guided 1 Week Ski Package",
+    seoTitle: "Gulmarg 7-Day Guided Ski Package",
+    seoDescription: "Join a 7-day fully guided ski week in Gulmarg. Enjoy Mount Apharwat powder, hotel stays, ski-in ski-out access, and Dal Lake houseboats.",
     category: "ski-packages",
     categoryName: "Ski Packages",
     duration: "7 Days",
@@ -165,6 +171,8 @@ export const packagesData: PackageItem[] = [
   {
     slug: "2-weeks-fully-guided-ski-package",
     title: "2 Weeks Fully Guided Ski Package",
+    seoTitle: "Gulmarg 14-Day Guided Ski Package",
+    seoDescription: "Experience 14 days of guided skiing in Gulmarg with certified guides, Apharwat powder bowls, lift passes, and Srinagar houseboat stays.",
     category: "ski-packages",
     categoryName: "Ski Packages",
     duration: "14 Days",
@@ -263,6 +271,8 @@ export const packagesData: PackageItem[] = [
   {
     slug: "rumtse-to-tso-moriri-trek",
     title: "Rumtse to Tso Moriri Trek — Ladakh",
+    seoTitle: "Rumtse to Tso Moriri Trek Ladakh",
+    seoDescription: "Trek from Rumtse to Tso Moriri across Ladakh's Changthang plateau, crossing six high mountain passes and remote Changpa nomad settlements.",
     category: "summer-packages",
     categoryName: "Summer Packages",
     duration: "10 nights / 11 days",
@@ -344,6 +354,8 @@ export const packagesData: PackageItem[] = [
   {
     slug: "chadar-frozen-river-trek",
     title: "Chadar Frozen River Trek — Ladakh",
+    seoTitle: "Chadar Frozen River Trek Ladakh",
+    seoDescription: "Walk on the frozen Zanskar River on the famous Chadar Trek in Ladakh. Cross frozen waterfalls, canyon gorges, and dramatic winter landscapes.",
     category: "summer-packages",
     categoryName: "Summer Packages",
     duration: "8 nights / 9 days",
@@ -415,6 +427,8 @@ export const packagesData: PackageItem[] = [
   {
     slug: "markha-valley-trek",
     title: "Markha Valley Trek — Ladakh",
+    seoTitle: "Markha Valley Trek Ladakh",
+    seoDescription: "Explore Ladakh's Markha Valley in Hemis National Park. Trek past ancient monasteries, remote villages, and cross the 5,260m Kongmaru La pass.",
     category: "summer-packages",
     categoryName: "Summer Packages",
     duration: "8 nights / 9 days",
@@ -486,6 +500,8 @@ export const packagesData: PackageItem[] = [
   {
     slug: "lamayuru-to-zanskar-trek",
     title: "Lamayuru to Zanskar Trek",
+    seoTitle: "Lamayuru to Zanskar Trek Ladakh",
+    seoDescription: "Traverse from Lamayuru to Padum across Zanskar's deep gorges, Sengge La pass, remote Buddhist gompas, and untouched trans-Himalayan valleys.",
     category: "summer-packages",
     categoryName: "Summer Packages",
     duration: "10–11 days trekking; 12–14 days including Leh arrival and transfers",
@@ -573,6 +589,8 @@ export const packagesData: PackageItem[] = [
   {
     slug: "warwan-valley-trek",
     title: "Warwan Valley Trek — 9 Days",
+    seoTitle: "Warwan Valley Trek Kashmir",
+    seoDescription: "Cross high Himalayan passes, glacial rivers, and untouched alpine meadows on the remote 9-day Warwan Valley wilderness trek in Kashmir.",
     category: "summer-packages",
     categoryName: "Summer Packages",
     duration: "8 Nights / 9 Days",
@@ -645,6 +663,8 @@ export const packagesData: PackageItem[] = [
   {
     slug: "gurez-valley-trek",
     title: "Gurez Valley Trek — 7 Days",
+    seoTitle: "Gurez Valley Trek Kashmir",
+    seoDescription: "Follow the Kishanganga River along the 7-day Gurez Valley trek in Kashmir, with views of Habba Khatoon peak, pine forests, and border meadows.",
     category: "summer-packages",
     categoryName: "Summer Packages",
     duration: "6 Nights / 7 Days",
@@ -707,6 +727,8 @@ export const packagesData: PackageItem[] = [
   {
     slug: "mount-harmukh-trek",
     title: "Mount Harmukh Trek — 7 Days",
+    seoTitle: "Mount Harmukh Trek Kashmir",
+    seoDescription: "Trek to Gangabal and Nundkol lakes beneath Mount Harmukh in Kashmir. Walk through ancient pine forests, alpine tarns, and high-altitude meadows.",
     category: "summer-packages",
     categoryName: "Summer Packages",
     duration: "6 Nights / 7 Days",
@@ -773,6 +795,8 @@ export const packagesData: PackageItem[] = [
   {
     slug: "kashmir-great-lakes-trek",
     title: "Kashmir Great Lakes Trek — 8 Days",
+    seoTitle: "Kashmir Great Lakes Trek",
+    seoDescription: "Trek the iconic Kashmir Great Lakes trail from Sonamarg to Naranag. Experience Vishansar, Gadsar Pass, and Gangabal Lake with certified guides.",
     category: "trekking",
     categoryName: "Trekking",
     duration: "7 Nights / 8 Days",
@@ -840,6 +864,8 @@ export const packagesData: PackageItem[] = [
   {
     slug: "tosamaidan-pir-panjal-trek",
     title: "Tosamaidan Pir Panjal Trek — 7 Days",
+    seoTitle: "Tosamaidan Pir Panjal Trek Kashmir",
+    seoDescription: "Explore Kashmir's vast Tosamaidan meadows and the wild Pir Panjal Range. Camp in virgin pine forests and trek offbeat trails away from crowds.",
     category: "trekking",
     categoryName: "Trekking",
     duration: "6 Nights / 7 Days",
@@ -902,6 +928,8 @@ export const packagesData: PackageItem[] = [
   {
     slug: "goecha-la-trek",
     title: "Goecha La Trek — Sikkim",
+    seoTitle: "Goecha La Trek Sikkim",
+    seoDescription: "Trek to Goecha La in Sikkim's Khangchendzonga National Park for eye-level panoramas of Mount Kanchenjunga (8,586m) through rhododendron forests.",
     category: "trekking",
     categoryName: "Trekking",
     duration: "10 Nights / 11 Days",
@@ -983,6 +1011,8 @@ export const packagesData: PackageItem[] = [
   {
     slug: "dzongri-trek",
     title: "Dzongri Trek — Sikkim",
+    seoTitle: "Dzongri Trek Sikkim",
+    seoDescription: "Catch sunrise over Mount Kanchenjunga on the classic 8-day Dzongri ridge trek in Sikkim's Khangchendzonga National Park with certified guides.",
     category: "trekking",
     categoryName: "Trekking",
     duration: "7 Nights / 8 Days",

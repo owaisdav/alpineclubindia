@@ -7,15 +7,25 @@ import { Button } from "@/components/ui/button";
 import { site } from "@/data/site";
 
 export const metadata: Metadata = {
-  title: "Our Promise | Adventure Without Limits, Safety Without Compromise | Alpine Club India",
+  title: "Our Promise | Adventure & Safety",
   description:
-    "We believe the greatest adventures begin with confidence. Responsible mountain practices, certified guiding, and an uncompromised commitment to your safety across the Himalayas.",
+    "We believe the greatest adventures begin with confidence. Responsible mountain practices, certified guiding, and an uncompromised commitment to safety.",
   alternates: { canonical: "/our-promise" },
   openGraph: {
-    title: "Our Promise | Alpine Club India",
-    description: "Adventure Without Limits. Safety Without Compromise. Alpine Club India mountain standards.",
+    title: "Our Promise | Adventure & Safety",
+    description:
+      "We believe the greatest adventures begin with confidence. Responsible mountain practices, certified guiding, and an uncompromised commitment to safety.",
     url: "/our-promise",
   },
+};
+
+const breadcrumbJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Home", item: `${site.url}/` },
+    { "@type": "ListItem", position: 2, name: "Our Promise", item: `${site.url}/our-promise` },
+  ],
 };
 
 export default function OurPromisePage() {
@@ -24,7 +34,11 @@ export default function OurPromisePage() {
   )}`;
 
   return (
-    <main className="min-h-screen bg-neutral-50/50">
+    <div className="min-h-screen bg-neutral-50/50">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
+      />
       {/* Page Header */}
       <PageHeader
         title="Our Promise"
@@ -90,6 +104,6 @@ export default function OurPromisePage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

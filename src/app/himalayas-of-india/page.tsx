@@ -8,25 +8,14 @@ import { ItineraryButton } from "@/components/forms/itinerary-button";
 import { site } from "@/data/site";
 
 export const metadata: Metadata = {
-  title: "The Indian Himalayas | Geography, Ranges, Peaks & Glaciers | Alpine Club India",
+  title: { absolute: "The Indian Himalayas: Ranges & Peaks | Alpine Club India" },
   description:
-    "Comprehensive geographical guide to the Indian Himalayas: major mountain ranges, 8,000m summits, glaciers, high passes, river systems, lakes, and alpine ecosystems.",
-  keywords: [
-    "Indian Himalayas",
-    "Himalayan mountain ranges",
-    "Kangchenjunga peak",
-    "Nanda Devi Uttarakhand",
-    "Siachen glacier",
-    "Zanskar river Ladakh",
-    "Himalayan geography",
-    "highest mountain passes India",
-    "Alpine Club India Himalayas guide",
-  ],
+    "Comprehensive guide to the Indian Himalayas: major mountain ranges, 8,000m summits, glaciers, high passes, river systems, and alpine ecosystems.",
   alternates: { canonical: "/himalayas-of-india" },
   openGraph: {
-    title: "The Indian Himalayas | Alpine Club India",
+    title: "The Indian Himalayas: Ranges & Peaks | Alpine Club India",
     description:
-      "Geography, mountain ranges, peaks, glaciers, rivers, and lakes across Jammu & Kashmir, Ladakh, Himachal, Uttarakhand, and Sikkim.",
+      "Comprehensive guide to the Indian Himalayas: major mountain ranges, 8,000m summits, glaciers, high passes, river systems, and alpine ecosystems.",
     url: "/himalayas-of-india",
     images: [
       {
@@ -39,9 +28,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "The Indian Himalayas | Alpine Club India",
+    title: "The Indian Himalayas: Ranges & Peaks | Alpine Club India",
     description:
-      "Geography, mountain ranges, peaks, glaciers, rivers, and lakes across the Indian Himalayas.",
+      "Comprehensive guide to the Indian Himalayas: major mountain ranges, 8,000m summits, glaciers, high passes, river systems, and alpine ecosystems.",
     images: [`${site.url}/images/destinations/sikkim/kangchenjunga.jpg`],
   },
 };
@@ -156,7 +145,7 @@ export default function HimalayasOfIndiaPage() {
   };
 
   return (
-    <main className="min-h-screen bg-neutral-50/50">
+    <div className="min-h-screen bg-neutral-50/50">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
@@ -518,6 +507,6 @@ export default function HimalayasOfIndiaPage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

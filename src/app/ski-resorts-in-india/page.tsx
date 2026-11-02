@@ -5,26 +5,14 @@ import { SectionHeading } from "@/components/shared/section-heading";
 import { site } from "@/data/site";
 
 export const metadata: Metadata = {
-  title: "Ski Resorts in India | Gulmarg, Auli, Solang & Narkanda | Alpine Club India",
+  title: { absolute: "Ski Resorts in India: Gulmarg & Auli | Alpine Club India" },
   description:
-    "Explore the spectacular ski resorts in India across the Himalayas: Gulmarg in J&K, Auli in Uttarakhand, Solang Valley near Manali, and Narkanda in Himachal Pradesh.",
-  keywords: [
-    "ski resorts in India",
-    "best ski resorts in India",
-    "Gulmarg ski resort",
-    "Auli ski resort",
-    "Solang valley skiing",
-    "Narkanda skiing Himachal",
-    "skiing in India cost",
-    "ski season in India",
-    "powder skiing India",
-    "Himalayan ski destinations",
-  ],
+    "Explore the top ski resorts in India across the Himalayas: Gulmarg in Kashmir, Auli in Uttarakhand, Solang Valley, and Narkanda in Himachal Pradesh.",
   alternates: { canonical: "/ski-resorts-in-india" },
   openGraph: {
-    title: "Ski Resorts in India | Alpine Club India",
+    title: "Ski Resorts in India: Gulmarg & Auli | Alpine Club India",
     description:
-      "Spectacular skiing destinations in the Himalayas: Gulmarg, Auli, Solang Valley, and Narkanda.",
+      "Explore the top ski resorts in India across the Himalayas: Gulmarg in Kashmir, Auli in Uttarakhand, Solang Valley, and Narkanda in Himachal Pradesh.",
     url: "/ski-resorts-in-india",
     images: [
       {
@@ -37,9 +25,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Ski Resorts in India | Alpine Club India",
+    title: "Ski Resorts in India: Gulmarg & Auli | Alpine Club India",
     description:
-      "Spectacular skiing destinations in the Himalayas: Gulmarg, Auli, Solang Valley, and Narkanda.",
+      "Explore the top ski resorts in India across the Himalayas: Gulmarg in Kashmir, Auli in Uttarakhand, Solang Valley, and Narkanda in Himachal Pradesh.",
     images: [`${site.url}/images/ski/powder-skiing.jpg`],
   },
 };
@@ -98,7 +86,7 @@ export default function SkiResortsInIndiaPage() {
   };
 
   return (
-    <main className="min-h-screen bg-neutral-50/50">
+    <div className="min-h-screen bg-neutral-50/50">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
@@ -248,6 +236,6 @@ export default function SkiResortsInIndiaPage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

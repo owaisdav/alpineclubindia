@@ -8,23 +8,12 @@ import { Button } from "@/components/ui/button";
 import { site } from "@/data/site";
 
 export const metadata: Metadata = {
-  title: "Gulmarg Ski Resort | Gondola, Apharwat Peak & Backcountry Powder | Alpine Club India",
+  title: { absolute: "Gulmarg Ski Resort: Gondola & Slopes | Alpine Club India" },
   description:
     "Complete guide to skiing in Gulmarg: About Gulmarg, Backcountry Skiing on Mount Apharwat, Ski Touring expeditions, and certified ski classes.",
-  keywords: [
-    "Gulmarg ski resort",
-    "Gulmarg Gondola phases",
-    "Apharwat peak skiing",
-    "backcountry skiing Gulmarg",
-    "Gulmarg powder snow",
-    "ski touring Gulmarg",
-    "ski classes Gulmarg",
-    "skiing in Kashmir",
-    "Alpine Club India Gulmarg",
-  ],
   alternates: { canonical: "/gulmarg-ski-resort" },
   openGraph: {
-    title: "Gulmarg Ski Resort | Alpine Club India",
+    title: "Gulmarg Ski Resort: Gondola & Slopes | Alpine Club India",
     description:
       "Explore Gulmarg Ski Resort: About Gulmarg, Backcountry Skiing, Ski Touring, and Ski Classes on Mount Apharwat.",
     url: "/gulmarg-ski-resort",
@@ -39,7 +28,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Gulmarg Ski Resort | Alpine Club India",
+    title: "Gulmarg Ski Resort: Gondola & Slopes | Alpine Club India",
     description:
       "Explore Gulmarg Ski Resort: About Gulmarg, Backcountry Skiing, Ski Touring, and Ski Classes on Mount Apharwat.",
     images: [`${site.url}/images/ski/apharwat-peaks.jpg`],
@@ -109,7 +98,7 @@ export default function GulmargSkiResortPage() {
   };
 
   return (
-    <main className="min-h-screen bg-neutral-50/50">
+    <div className="min-h-screen bg-neutral-50/50">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
@@ -209,6 +198,6 @@ export default function GulmargSkiResortPage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

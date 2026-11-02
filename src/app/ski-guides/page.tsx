@@ -7,25 +7,14 @@ import { Button } from "@/components/ui/button";
 import { site } from "@/data/site";
 
 export const metadata: Metadata = {
-  title: "Certified Ski Guides in Gulmarg | Mountain Leaders & Avalanche Safety | Alpine Club India",
+  title: "Certified Ski Guides in Gulmarg",
   description:
-    "Local knowledge. Expertly trained. Technical expertise. A safety-first mindset. Explore Gulmarg's Mount Apharwat with certified backcountry ski guides at $200 USD per day.",
-  keywords: [
-    "hire ski guide Gulmarg",
-    "Gulmarg ski guide cost",
-    "certified ski guides Gulmarg",
-    "Apharwat backcountry guide",
-    "Tiger ski guide Gulmarg",
-    "avalanche safety Gulmarg guide",
-    "ski instructor Gulmarg",
-    "private ski guide Kashmir",
-    "Alpine Club India ski guides",
-  ],
+    "Hire certified backcountry ski guides in Gulmarg. Local mountain leaders with avalanche safety training and powder guiding at $200 USD per day.",
   alternates: { canonical: "/ski-guides" },
   openGraph: {
-    title: "Our Ski Guides | Alpine Club India",
+    title: "Certified Ski Guides in Gulmarg",
     description:
-      "Certified local ski guides with in-depth snowpack knowledge, avalanche safety training, and high-alpine freeride experience at $200 USD per day.",
+      "Hire certified backcountry ski guides in Gulmarg. Local mountain leaders with avalanche safety training and powder guiding at $200 USD per day.",
     url: "/ski-guides",
     images: [
       {
@@ -38,9 +27,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Certified Ski Guides in Gulmarg | Alpine Club India",
+    title: "Certified Ski Guides in Gulmarg",
     description:
-      "Certified backcountry ski guides in Gulmarg. Mountain leaders and avalanche safety experts at $200 USD per day.",
+      "Hire certified backcountry ski guides in Gulmarg. Local mountain leaders with avalanche safety training and powder guiding at $200 USD per day.",
     images: [`${site.url}/images/ski/apharwat-peaks.jpg`],
   },
 };

@@ -4,7 +4,7 @@ import { Button } from "@/components/ui/button";
 
 export default function NotFound() {
   return (
-    <main className="min-h-[80vh] flex items-center justify-center bg-neutral-50/50 py-16 sm:py-24 px-5 sm:px-6">
+    <div className="min-h-[80vh] flex items-center justify-center bg-neutral-50/50 py-16 sm:py-24 px-5 sm:px-6">
       <div className="mx-auto max-w-2xl text-center">
         {/* Mountain Compass Icon Badge */}
         <div className="mx-auto flex h-20 w-20 items-center justify-center rounded-3xl bg-brand/10 text-brand shadow-xs">
@@ -109,6 +109,6 @@ export default function NotFound() {
           </div>
         </div>
       </div>
-    </main>
+    </div>
   );
 }

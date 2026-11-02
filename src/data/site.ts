@@ -1,12 +1,13 @@
 export const site = {
   name: "Alpine Club India",
+  alternateNames: ["Gulmarg Guides Agency"],
   legalName: "Alpine Club India",
   shortName: "Alpine Club",
   logo: "/Alpine_logo_20261015_181802_0000.svg",
   tagline: "Mountain Guides & Himalayan Tours",
   description:
     "Handcrafted ski expeditions in Gulmarg, classic Kashmir journeys, and high-altitude Himalayan treks, guided by local mountain experts who call these peaks home.",
-  url: "https://www.alpineclubindia.com",
+  url: "https://alpineclubindia.com",
   phone: "+91 8082111967",
   phoneHref: "tel:+918082111967",
   email: "info@alpineclubindia.com",
@@ -48,10 +49,10 @@ export const site = {
   /** Image used by the TravelAgency JSON-LD schema (image/logo fields).
    *  Social-share cards are generated separately, see src/lib/og.tsx. */
   ogImage: {
-    url: "/images/hero/home-image.avif",
-    width: 2000,
-    height: 2000,
-    alt: "Red Gulmarg Gondola cabins crossing above snowy pine forests and skiers, Gulmarg, Kashmir",
+    url: "/images/hero/home-page-image.jpeg",
+    width: 1600,
+    height: 900,
+    alt: "Red Gulmarg Gondola cabins crossing above snowy pine forests and skiers below Apharwat peak, Gulmarg, Kashmir",
   },
 } as const;
 

@@ -23,29 +23,26 @@ export async function generateMetadata({
 }: DestinationPageProps): Promise<Metadata> {
   const { slug } = await params;
   const destination = getDestinationBySlug(slug);
-  if (!destination) return { title: "Destination not found" };
+  if (!destination) return { title: "Destination Not Found" };
+
+  const pageTitle = `${destination.name} Tours & Treks`;
+  const pageDesc = destination.shortDescription.length <= 160
+    ? destination.shortDescription
+    : destination.shortDescription.slice(0, 157).replace(/\s+\S*$/, "") + "...";
 
   return {
-    title: `${destination.name} Mountain Guide & Expeditions | Alpine Club India`,
-    description: destination.shortDescription,
-    keywords: [
-      destination.name,
-      destination.country,
-      `${destination.name} tour packages`,
-      `${destination.name} travel guide`,
-      `${destination.name} best time to visit`,
-      `Alpine Club India · ${destination.name}`,
-    ],
+    title: pageTitle,
+    description: pageDesc,
     alternates: { canonical: `/destinations/${destination.slug}` },
     openGraph: {
-      title: `${destination.name}, ${destination.tagline}`,
-      description: destination.shortDescription,
+      title: pageTitle,
+      description: pageDesc,
       url: `/destinations/${destination.slug}`,
     },
     twitter: {
       card: "summary_large_image",
-      title: `${destination.name}, ${destination.tagline}`,
-      description: destination.shortDescription,
+      title: pageTitle,
+      description: pageDesc,
     },
   };
 }

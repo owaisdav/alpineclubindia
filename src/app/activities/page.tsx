@@ -8,42 +8,30 @@ import { Button } from "@/components/ui/button";
 import { site } from "@/data/site";
 
 export const metadata: Metadata = {
-  title: "Himalayan Activities | Trekking, Hiking & Expeditions | Alpine Club India",
+  title: { absolute: "Himalayan Trekking & Ski Activities | Alpine Club India" },
   description:
-    "Explore world-class Himalayan adventures: high-altitude trekking to Kangchenjunga in Sikkim, alpine day hikes in Kashmir, winter snowshoeing, and 7,000m mountaineering expeditions in Ladakh.",
-  keywords: [
-    "Himalayan trekking",
-    "alpine day hikes Kashmir",
-    "winter snowshoeing Gulmarg",
-    "mountaineering expeditions Ladakh",
-    "high altitude trekking India",
-    "Kashmir trekking guides",
-    "Sikkim Kangchenjunga trek",
-    "Stok Kangri climbing",
-    "Chadar frozen river trek",
-    "Himalayan adventure packages",
-  ],
+    "Explore world-class Himalayan adventures: high-altitude trekking in Sikkim, alpine day hikes in Kashmir, winter snowshoeing, and expeditions in Ladakh.",
   alternates: { canonical: "/activities" },
   openGraph: {
-    title: "Activities & Expeditions | Alpine Club India",
+    title: "Himalayan Trekking & Ski Activities | Alpine Club India",
     description:
-      "World-class high-altitude trekking, alpine day hikes, winter snowshoeing, and mountaineering expeditions across Kashmir, Ladakh, and Sikkim.",
+      "Explore world-class Himalayan adventures: high-altitude trekking in Sikkim, alpine day hikes in Kashmir, winter snowshoeing, and expeditions in Ladakh.",
     url: "/activities",
     images: [
       {
-        url: "/images/hero/gulmarg-hero.jpg",
-        width: 1200,
-        height: 630,
+        url: `${site.url}/images/hero/home-page-image.jpeg`,
+        width: 1600,
+        height: 900,
         alt: "Alpine Club India Himalayan Activities",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Activities & Expeditions | Alpine Club India",
+    title: "Himalayan Trekking & Ski Activities | Alpine Club India",
     description:
-      "High-altitude trekking, alpine day hikes, winter snowshoeing, and 7,000m mountaineering expeditions in the Indian Himalayas.",
-    images: ["/images/hero/gulmarg-hero.jpg"],
+      "Explore world-class Himalayan adventures: high-altitude trekking in Sikkim, alpine day hikes in Kashmir, winter snowshoeing, and expeditions in Ladakh.",
+    images: [`${site.url}/images/hero/home-page-image.jpeg`],
   },
 };
 
@@ -100,19 +88,19 @@ export default function ActivitiesPage() {
         "@type": "ListItem",
         position: 1,
         name: "Home",
-        item: "https://www.alpineclubindia.com",
+        item: `${site.url}`,
       },
       {
         "@type": "ListItem",
         position: 2,
         name: "Activities",
-        item: "https://www.alpineclubindia.com/activities",
+        item: `${site.url}/activities`,
       },
     ],
   };
 
   return (
-    <main className="min-h-screen bg-neutral-50/50">
+    <div className="min-h-screen bg-neutral-50/50">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
@@ -212,6 +200,6 @@ export default function ActivitiesPage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

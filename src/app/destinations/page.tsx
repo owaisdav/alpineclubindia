@@ -5,27 +5,17 @@ import { ArrowUpRight } from "lucide-react";
 import { PageHeader } from "@/components/shared/page-header";
 import { SectionHeading } from "@/components/shared/section-heading";
 import { destinations } from "@/data/destinations";
+import { site } from "@/data/site";
 
 export const metadata: Metadata = {
-  title: "Himalayan Destinations | Kashmir, Ladakh & Sikkim | Alpine Club India",
+  title: { absolute: "Himalayan Destinations: Kashmir & Ladakh | Alpine Club India" },
   description:
-    "Explore our premier mountain destinations across Kashmir, Ladakh, and Sikkim. Guided by certified local Himalayan mountain guides and winter ski instructors.",
-  keywords: [
-    "Kashmir travel guide",
-    "Ladakh tours",
-    "Sikkim expeditions",
-    "Himalayan destinations",
-    "Gulmarg Kashmir",
-    "Leh Ladakh travel",
-    "Yuksom Sikkim",
-    "Himalayan mountain regions",
-    "Alpine Club India destinations",
-  ],
+    "Explore premier mountain destinations across Kashmir, Ladakh, and Sikkim with certified local Himalayan guides and winter backcountry instructors.",
   alternates: { canonical: "/destinations" },
   openGraph: {
-    title: "Himalayan Destinations | Kashmir, Ladakh & Sikkim",
+    title: "Himalayan Destinations: Kashmir & Ladakh | Alpine Club India",
     description:
-      "Handcrafted itineraries and certified mountain guides across Kashmir, Ladakh, and Sikkim.",
+      "Explore premier mountain destinations across Kashmir, Ladakh, and Sikkim with certified local Himalayan guides and winter backcountry instructors.",
     url: "/destinations",
     images: [
       {
@@ -38,9 +28,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Himalayan Destinations | Kashmir, Ladakh & Sikkim",
+    title: "Himalayan Destinations: Kashmir & Ladakh | Alpine Club India",
     description:
-      "Handcrafted itineraries and certified mountain guides across Kashmir, Ladakh, and Sikkim.",
+      "Explore premier mountain destinations across Kashmir, Ladakh, and Sikkim with certified local Himalayan guides and winter backcountry instructors.",
     images: ["/images/destinations/kashmir/gulmarg.jpg"],
   },
 };
@@ -54,13 +44,13 @@ export default function DestinationsPage() {
         "@type": "ListItem",
         position: 1,
         name: "Home",
-        item: "https://www.alpineclubindia.com",
+        item: `${site.url}`,
       },
       {
         "@type": "ListItem",
         position: 2,
         name: "Destinations",
-        item: "https://www.alpineclubindia.com/destinations",
+        item: `${site.url}/destinations`,
       },
     ],
   };

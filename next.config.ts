@@ -15,6 +15,21 @@ const nextConfig: NextConfig = {
     minimumCacheTTL: 60 * 60 * 24 * 30, // 30 days cache for optimal lazy loading
     qualities: [75, 90],
   },
+  async redirects() {
+    return [
+      {
+        source: "/:path*",
+        has: [
+          {
+            type: "host",
+            value: "www.alpineclubindia.com",
+          },
+        ],
+        destination: "https://alpineclubindia.com/:path*",
+        permanent: true,
+      },
+    ];
+  },
   async headers() {
     return [
       {

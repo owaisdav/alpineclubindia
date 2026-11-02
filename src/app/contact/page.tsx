@@ -15,14 +15,14 @@ import { ItineraryButton } from "@/components/forms/itinerary-button";
 import { site } from "@/data/site";
 
 export const metadata: Metadata = {
-  title: "Contact Us | Gulmarg Mountain Office & Certified Guides | Alpine Club India",
+  title: "Contact Us | Gulmarg Mountain Office",
   description:
-    "Direct contact with Alpine Club India mountain office on Gulmarg Road. Call +91 8082111967 or email info@alpineclubindia.com for custom Gulmarg ski and Himalayan trekking itineraries.",
+    "Direct contact with Alpine Club India on Gulmarg Road. Call +91 8082111967 or email info@alpineclubindia.com for custom ski and trekking itineraries.",
   alternates: { canonical: "/contact" },
   openGraph: {
-    title: "Contact Us | Alpine Club India",
+    title: "Contact Us | Gulmarg Mountain Office",
     description:
-      "Direct contact with our Gulmarg mountain office on Gulmarg Road. Certified guides ready to plan your ski or trekking adventure.",
+      "Direct contact with Alpine Club India on Gulmarg Road. Call +91 8082111967 or email info@alpineclubindia.com for custom ski and trekking itineraries.",
     url: "/contact",
   },
 };
@@ -37,6 +37,7 @@ const contactJsonLd = {
   mainEntity: {
     "@type": "Organization",
     name: site.legalName,
+    alternateName: site.alternateNames,
     url: site.url,
     sameAs: [site.googleReviewsUrl],
     telephone: site.phone,

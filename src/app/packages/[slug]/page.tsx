@@ -41,31 +41,23 @@ export async function generateMetadata({ params }: PackagePageProps): Promise<Me
 
   if (!pkg) {
     return {
-      title: "Package Not Found | Alpine Club India",
+      title: "Package Not Found",
     };
   }
 
-  const cleanDescription = pkg.description.replace(/\s+/g, " ").trim().slice(0, 160);
-  const keywords = [
-    pkg.title,
-    `${pkg.title} package`,
-    `${pkg.title} cost`,
-    `${pkg.title} itinerary`,
-    `${pkg.title} booking`,
-    pkg.region || "Himalayas",
-    pkg.categoryName,
-    "Alpine Club India",
-    "Himalayan expeditions",
-    ...(pkg.route ? pkg.route.split(/→|->/).map((s) => s.trim()) : []),
-  ].filter(Boolean);
+  const cleanTitle = pkg.seoTitle || pkg.title;
+  const cleanDescription =
+    pkg.seoDescription ||
+    (pkg.description.length <= 160
+      ? pkg.description
+      : pkg.description.slice(0, 157).replace(/\s+\S*$/, "") + "...");
 
   return {
-    title: `${pkg.title} | ${pkg.region || "Himalayas"} | Alpine Club India`,
+    title: cleanTitle,
     description: cleanDescription,
-    keywords,
     alternates: { canonical: `/packages/${pkg.slug}` },
     openGraph: {
-      title: `${pkg.title} | Alpine Club India Deals & Packages`,
+      title: cleanTitle,
       description: cleanDescription,
       url: `/packages/${pkg.slug}`,
       type: "website",
@@ -80,7 +72,7 @@ export async function generateMetadata({ params }: PackagePageProps): Promise<Me
     },
     twitter: {
       card: "summary_large_image",
-      title: `${pkg.title} | Alpine Club India`,
+      title: cleanTitle,
       description: cleanDescription,
       images: [`${site.url}${pkg.image}`],
     },
@@ -164,22 +156,27 @@ export default async function PackageDetailPage({ params }: PackagePageProps) {
     "@type": "TouristTrip",
     name: pkg.title,
     description: pkg.description,
+    image: `${site.url}${pkg.image}`,
     touristType: [
       pkg.category === "ski-packages" ? "Skiers & Snowboarders" : "Trekkers & Alpine Hikers",
       "Adventure Travelers",
     ],
-    offers: {
-      "@type": "Offer",
-      name: pkg.title,
-      price: pkg.price ? pkg.price.replace(/[^0-9]/g, "") || undefined : undefined,
-      priceCurrency: pkg.price?.includes("$") ? "USD" : "INR",
-      availability: "https://schema.org/InStock",
-      url: `${site.url}/packages/${pkg.slug}`,
-      validFrom: "2026-01-01",
-    },
+    ...(pkg.price && pkg.price.replace(/[^0-9]/g, "")
+      ? {
+          offers: {
+            "@type": "Offer",
+            name: pkg.title,
+            price: pkg.price.replace(/[^0-9]/g, ""),
+            priceCurrency: pkg.price.includes("$") ? "USD" : "INR",
+            availability: "https://schema.org/InStock",
+            url: `${site.url}/packages/${pkg.slug}`,
+          },
+        }
+      : {}),
     provider: {
       "@type": "TravelAgency",
       name: site.name,
+      alternateName: site.alternateNames,
       url: site.url,
       telephone: site.phone,
       email: site.email,
@@ -216,7 +213,7 @@ export default async function PackageDetailPage({ params }: PackagePageProps) {
   };
 
   return (
-    <main className="min-h-screen bg-neutral-50/50">
+    <div className="min-h-screen bg-neutral-50/50">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
@@ -522,6 +519,6 @@ export default async function PackageDetailPage({ params }: PackagePageProps) {
           </div>
         )}
       </section>
-    </main>
+    </div>
   );
 }

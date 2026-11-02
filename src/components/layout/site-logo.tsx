@@ -36,7 +36,7 @@ export function SiteLogo({
         >
           <Image
             src={site.logo}
-            alt={site.name}
+            alt=""
             width={180}
             height={90}
             className="h-11 w-auto sm:h-13 max-w-[160px] sm:max-w-[190px] object-contain"
@@ -47,7 +47,7 @@ export function SiteLogo({
         <span className="inline-flex items-center" aria-hidden="true">
           <Image
             src={site.logo}
-            alt={site.name}
+            alt=""
             width={190}
             height={95}
             className="h-10 w-auto sm:h-12 md:h-13 max-w-[140px] sm:max-w-[180px] md:max-w-[210px] object-contain transition-transform duration-200 group-hover:scale-[1.02]"

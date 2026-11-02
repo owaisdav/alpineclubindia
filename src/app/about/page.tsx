@@ -9,14 +9,14 @@ import { site } from "@/data/site";
 import { testimonials } from "@/data/testimonials";
 
 export const metadata: Metadata = {
-  title: "About Us | Passionate Mountain & Ski Guides | Alpine Club India",
+  title: "About Us | Mountain & Ski Guides",
   description:
-    "Alpine Club India is a team of passionate mountain and ski guides based across different mountain destinations, coming together in different seasons to create unforgettable mountain experiences.",
+    "Alpine Club India is a team of passionate mountain and ski guides coming together in different seasons to create unforgettable Himalayan adventures.",
   alternates: { canonical: "/about" },
   openGraph: {
-    title: "About Us | Alpine Club India",
+    title: "About Us | Mountain & Ski Guides",
     description:
-      "Alpine Club India is a team of passionate mountain and ski guides based across different mountain destinations, coming together in different seasons to create unforgettable mountain experiences.",
+      "Alpine Club India is a team of passionate mountain and ski guides coming together in different seasons to create unforgettable Himalayan adventures.",
     url: "/about",
   },
 };
@@ -28,9 +28,22 @@ const reviewStats = [
   { figure: `${site.stats.yearsExperience}+`, label: "Years on the mountain" },
 ];
 
+const breadcrumbJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Home", item: `${site.url}/` },
+    { "@type": "ListItem", position: 2, name: "About", item: `${site.url}/about` },
+  ],
+};
+
 export default function AboutPage() {
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
+      />
       <PageHeader
         title="About Alpine Club India"
         subtitle="A team of passionate mountain and ski guides coming together across seasons to create unforgettable Himalayan experiences."
