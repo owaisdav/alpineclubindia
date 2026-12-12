@@ -15,6 +15,21 @@ export const metadata: Metadata = {
     description:
       "Book spontaneous last-minute departures in Gulmarg, Kashmir, and Ladakh with certified local mountain guides. 24/7 mountain desk response.",
     url: "/last-minute-trip",
+    images: [
+      {
+        url: `${site.url}/images/hero/home-page-image.jpeg`,
+        width: 1600,
+        height: 900,
+        alt: "Last Minute Tours Alpine Club India",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Last Minute Tours | Spontaneous Trips",
+    description:
+      "Book spontaneous last-minute departures in Gulmarg, Kashmir, and Ladakh with certified local mountain guides. 24/7 mountain desk response.",
+    images: [`${site.url}/images/hero/home-page-image.jpeg`],
   },
 };
 

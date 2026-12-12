@@ -26,6 +26,10 @@ export interface PackageItem {
   exclusions?: string[];
   image: string;
   itinerary?: ItineraryDay[];
+  extraContent?: {
+    heading: string;
+    paragraphs: string[];
+  }[];
 }
 
 export const packagesData: PackageItem[] = [
@@ -106,6 +110,14 @@ export const packagesData: PackageItem[] = [
                 "description": "Morning Shikara cruise across Dal Lake followed by airport departure."
           }
     ],
+      extraContent: [
+      {
+            "heading": "Gulmarg Ski Package & Mount Apharwat Planning",
+            "paragraphs": [
+                  "This 10-day Gulmarg ski package is structured for riders looking for guided skiing Gulmarg on Mount Apharwat across diverse weather cycles. Based in Gulmarg, Kashmir, the itinerary takes advantage of the best season from December to April when maritime-dry powder covers both alpine bowls and sheltered pine tree runs. Because the terrain is rated moderate to difficult, your private leaders evaluate daily avalanche bulletins before ascending Phase 2. Explore the full <a href=\"/gulmarg-ski-resort\" className=\"text-brand hover:underline font-semibold\">Gulmarg Ski Resort</a> area, hire our <a href=\"/ski-guides\" className=\"text-brand hover:underline font-semibold\">certified ski guides</a> for custom line selection, or <a href=\"/contact\" className=\"text-brand hover:underline font-semibold\">contact our mountain desk</a> to confirm winter bookings."
+            ]
+      }
+],
   },
   {
     slug: "fully-guided-1-week-ski-package",
@@ -167,6 +179,15 @@ export const packagesData: PackageItem[] = [
                 "description": "Peaceful sunrise cruise on Dal Lake and transfer to Srinagar Airport."
           }
     ],
+      extraContent: [
+      {
+            "heading": "Guided Skiing Gulmarg & Alpine Bowl Experience",
+            "paragraphs": [
+                  "Planning a one-week Gulmarg ski package gives winter travelers the ideal balance of lift-assisted bowl descents and deep pine forest powder on Mount Apharwat. Operating in Gulmarg, Kashmir throughout the prime season from December to April, this guided skiing Gulmarg itinerary accommodates riders across moderate to difficult alpine zones. The week includes full safety briefings, transceiver orientation, and structured route planning.",
+                  "Whether you are navigating Mary's Shoulder, taking laps through the Kongdoori tree-lines during storms, or dropping into backcountry bowls, local guides ensure you travel on vetted lines. Our mountain leaders coordinate lift tickets for the Gulmarg Gondola, check avalanche safety gear daily, and advise on optimal weather windows for Phase 1 and Phase 2 ascents. Check out our comprehensive <a href=\"/gulmarg-ski-resort\" className=\"text-brand hover:underline font-semibold\">Gulmarg Ski Resort guide</a>, review available <a href=\"/ski-guides\" className=\"text-brand hover:underline font-semibold\">certified ski guides</a>, compare other <a href=\"/packages\" className=\"text-brand hover:underline font-semibold\">Himalayan tour packages</a>, or explore our <a href=\"/destinations/kashmir\" className=\"text-brand hover:underline font-semibold\">Kashmir travel information</a>."
+            ]
+      }
+],
   },
   {
     slug: "2-weeks-fully-guided-ski-package",
@@ -263,6 +284,14 @@ export const packagesData: PackageItem[] = [
                 "description": "Morning Shikara ride on Dal Lake and airport departure."
           }
     ],
+      extraContent: [
+      {
+            "heading": "Two-Week Gulmarg Ski Package & Backcountry Immersion",
+            "paragraphs": [
+                  "Our comprehensive two-week Gulmarg ski package provides an in-depth Himalayan winter immersion across Gulmarg and Srinagar, Kashmir. Running through the peak season from December to April with moderate to difficult terrain ratings, this extended itinerary allows skiers and snowboarders to experience multiple snowstorms and bluebird powder days on Mount Apharwat. Extended stays give you ample time to rest, explore remote bowls like Shark's Fin, and conclude with two tranquil days on Dal Lake. Read our <a href=\"/gulmarg-ski-resort\" className=\"text-brand hover:underline font-semibold\">Gulmarg Ski Resort slopes guide</a>, book <a href=\"/ski-guides\" className=\"text-brand hover:underline font-semibold\">expert ski guides</a>, and view our <a href=\"/destinations/kashmir\" className=\"text-brand hover:underline font-semibold\">Kashmir trip planning guide</a>."
+            ]
+      }
+],
   },
 
   // ==========================================
@@ -350,6 +379,14 @@ export const packagesData: PackageItem[] = [
                 "description": "Spectacular drive through Indus gorges back to Leh for a farewell dinner."
           }
     ],
+      extraContent: [
+      {
+            "heading": "Rumtse to Tso Moriri Trek & High-Altitude Logistics",
+            "paragraphs": [
+                  "The Rumtse to Tso Moriri trek is an extraordinary high-altitude Changthang expedition in Ladakh, India covering 140 km from the trailhead at Rumtse to the high lake settlement at Karzok on the shores of Tso Moriri. With multiple passes exceeding a maximum altitude of 5,400 m, this difficult trail requires thorough acclimatization. The best time for treks along this itinerary is from July to September when remote nomadic pasturelands and high passes remain free of deep snow. Review our <a href=\"/destinations/ladakh\" className=\"text-brand hover:underline font-semibold\">Ladakh destination guide</a>, learn about <a href=\"/activities/trekking\" className=\"text-brand hover:underline font-semibold\">Himalayan trekking preparation</a>, or <a href=\"/contact\" className=\"text-brand hover:underline font-semibold\">contact our team</a> for custom expedition departures."
+            ]
+      }
+],
   },
   {
     slug: "chadar-frozen-river-trek",
@@ -423,6 +460,14 @@ export const packagesData: PackageItem[] = [
                 "description": "Transfer to Leh airport with aerial views of the snow-covered Himalayas."
           }
     ],
+      extraContent: [
+      {
+            "heading": "Chadar Frozen River Trek & Winter Ice Conditions",
+            "paragraphs": [
+                  "The Chadar frozen river trek is one of the most unique winter wilderness journeys in the world, traversing approximately 65 km over the frozen Zanskar river in Ladakh. Operating exclusively between Shingra Koma and the frozen waterfall at Naerak at a maximum altitude of 3,390 m, the best time for treks on the winter Chadar itinerary is during deep winter from January to February when the ice sheet solidifies. Rated as difficult due to sub-zero temperatures, every expedition requires specialized footwear, extreme cold gear, and experienced local Zanskari leaders. Discover our other <a href=\"/destinations/ladakh\" className=\"text-brand hover:underline font-semibold\">Ladakh wilderness expeditions</a>, browse available <a href=\"/packages\" className=\"text-brand hover:underline font-semibold\">Himalayan tour packages</a>, or <a href=\"/contact\" className=\"text-brand hover:underline font-semibold\">inquire directly</a>."
+            ]
+      }
+],
   },
   {
     slug: "markha-valley-trek",
@@ -496,6 +541,15 @@ export const packagesData: PackageItem[] = [
                 "description": "Transfer to airport for your onward flight."
           }
     ],
+      extraContent: [
+      {
+            "heading": "Markha Valley Trek Route & Trail Considerations",
+            "paragraphs": [
+                  "The classic Markha Valley trek spans roughly 75 km through Hemis National Park in Ladakh, starting from the river crossing at Chilling and concluding at Shang Sumdo. The route crosses Kongmaru La at a maximum altitude of 5,260 m, presenting moderate to difficult trail conditions amidst dramatic canyon scenery, mud-brick monasteries, and high meadows below Kang Yatse.",
+                  "The best time for treks following this Markha Valley trek itinerary is from June to October when river levels are manageable and homestays welcome hikers. Plan ahead with our <a href=\"/destinations/ladakh\" className=\"text-brand hover:underline font-semibold\">Ladakh travel guide</a>, explore our full roster of <a href=\"/activities/trekking\" className=\"text-brand hover:underline font-semibold\">Himalayan trekking adventures</a>, and view customized <a href=\"/packages\" className=\"text-brand hover:underline font-semibold\">Himalayan packages</a>."
+            ]
+      }
+],
   },
   {
     slug: "lamayuru-to-zanskar-trek",
@@ -585,6 +639,14 @@ export const packagesData: PackageItem[] = [
                 "description": "Scenic drive across Pensi La pass and Suru Valley back to Leh."
           }
     ],
+      extraContent: [
+      {
+            "heading": "Lamayuru to Zanskar Trek Traverse Notes",
+            "paragraphs": [
+                  "The Lamayuru to Zanskar trek traverses 145 km across Ladakh and Zanskar from Lamayuru monastery over Sengi La (5,050 m) to Padum. The best time for treks on this challenging itinerary is July to September. Learn more through our <a href=\"/destinations/ladakh\" className=\"text-brand hover:underline font-semibold\">Ladakh trekking overview</a>, view all <a href=\"/activities/trekking\" className=\"text-brand hover:underline font-semibold\">Himalayan trekking itineraries</a>, and <a href=\"/contact\" className=\"text-brand hover:underline font-semibold\">contact our guides</a>."
+            ]
+      }
+],
   },
   {
     slug: "warwan-valley-trek",
@@ -659,6 +721,14 @@ export const packagesData: PackageItem[] = [
                 "description": "Drive through apple orchards and saffron fields back to Srinagar."
           }
     ],
+      extraContent: [
+      {
+            "heading": "Warwan Valley Trek Mountain Crossing Notes",
+            "paragraphs": [
+                  "The remote Warwan Valley trek links the arid landscapes of Suru Valley in Ladakh with the lush cedar forests of Warwan in Kashmir. Covering 95 km from Panikhar over glacier moraines to Lomvilad Pass at 4,400 m before descending into Sukhnai, this difficult crossover trail demands stamina and experienced guidance. The best time for treks following this Warwan Valley trek itinerary is from July to September. Consult our <a href=\"/destinations/kashmir\" className=\"text-brand hover:underline font-semibold\">Kashmir trekking guide</a>, explore <a href=\"/destinations/ladakh\" className=\"text-brand hover:underline font-semibold\">Ladakh regional routes</a>, and view all <a href=\"/activities/trekking\" className=\"text-brand hover:underline font-semibold\">guided trekking packages</a>."
+            ]
+      }
+],
   },
   {
     slug: "gurez-valley-trek",
@@ -723,6 +793,14 @@ export const packagesData: PackageItem[] = [
                 "description": "Scenic return journey across Razdan Pass back to Srinagar."
           }
     ],
+      extraContent: [
+      {
+            "heading": "Gurez Valley Trek Heritage & Border Meadow Walk",
+            "paragraphs": [
+                  "The scenic Gurez Valley trek takes adventurers through one of the most untouched border regions in Kashmir along the Kishanganga river. Spanning approximately 50 km from Dawar through traditional log-hut hamlets to Puzi Pass at 3,960 m, this moderate trail combines alpine meadows with deep cultural heritage. The best time for treks on this Gurez Valley trek itinerary is from June to September when Razdan Pass remains accessible. Discover more in our <a href=\"/destinations/kashmir\" className=\"text-brand hover:underline font-semibold\">Kashmir travel overview</a>, check our <a href=\"/packages\" className=\"text-brand hover:underline font-semibold\">curated trekking packages</a>, or <a href=\"/contact\" className=\"text-brand hover:underline font-semibold\">reach our mountain team</a>."
+            ]
+      }
+],
   },
   {
     slug: "mount-harmukh-trek",
@@ -787,6 +865,14 @@ export const packagesData: PackageItem[] = [
                 "description": "Descend through pine woods to Naranag and drive back to Srinagar."
           }
     ],
+      extraContent: [
+      {
+            "heading": "Mount Harmukh Trek & Gangabal Sacred Lake Route",
+            "paragraphs": [
+                  "The historic Mount Harmukh trek starts from the ancient 8th-century stone temple ruins of Naranag in Kashmir, ascending 45 km through dense pine forests to Gangabal Lake at the foot of Mount Harmukh. Reaching a maximum altitude of 4,100 m, this moderate to difficult route offers sacred lake vistas beneath Harmukh's precipitous granite walls. The best time for treks on this Mount Harmukh trek itinerary is July to September when alpine trails are snow-free. Explore our <a href=\"/destinations/kashmir\" className=\"text-brand hover:underline font-semibold\">Kashmir trekking guide</a>, review our <a href=\"/activities/trekking\" className=\"text-brand hover:underline font-semibold\">Himalayan hiking itineraries</a>, or <a href=\"/contact\" className=\"text-brand hover:underline font-semibold\">contact our expedition office</a>."
+            ]
+      }
+],
   },
 
   // ==========================================
@@ -860,6 +946,14 @@ export const packagesData: PackageItem[] = [
                 "description": "Descend through Trunkhol pine forests to ancient Naranag and drive to Srinagar."
           }
     ],
+      extraContent: [
+      {
+            "heading": "Kashmir Great Lakes Trek Route & High Alpine Passes",
+            "paragraphs": [
+                  "Widely considered the crown jewel of Kashmir hiking, the Kashmir Great Lakes trek covers 72 km from Shitkadi near Sonamarg over three high passes to Naranag. Trekkers traverse pristine high-altitude tarns including Vishansar, Kishansar, Gadsar, Satsar, and Gangabal, crossing Gadsar Pass at 4,200 m. The best time for treks following this Kashmir Great Lakes trek itinerary is from July to September. Review our <a href=\"/destinations/kashmir\" className=\"text-brand hover:underline font-semibold\">Kashmir destination guide</a>, learn about <a href=\"/activities/trekking\" className=\"text-brand hover:underline font-semibold\">Himalayan trekking safety</a>, and compare all <a href=\"/packages\" className=\"text-brand hover:underline font-semibold\">guided Himalayan packages</a>."
+            ]
+      }
+],
   },
   {
     slug: "tosamaidan-pir-panjal-trek",
@@ -924,6 +1018,14 @@ export const packagesData: PackageItem[] = [
                 "description": "Morning nature walk and private transfer back to Srinagar."
           }
     ],
+      extraContent: [
+      {
+            "heading": "Tosamaidan Pir Panjal Trek Meadow Traverse Notes",
+            "paragraphs": [
+                  "The Tosamaidan Pir Panjal trek explores the vast undulating meadow plateau of Tosamaidan in Budgam, Kashmir, crossing roughly 55 km from Sitinag to the pine-scented valleys near Drang and Gulmarg. Crossing alpine passes at a maximum altitude of 4,050 m, this moderate trail rewards hikers with views of the Pir Panjal range and remote shepherd settlements. The best time for treks on this Tosamaidan Pir Panjal trek itinerary is June to October. Explore our nearby <a href=\"/destinations/kashmir\" className=\"text-brand hover:underline font-semibold\">Kashmir destinations</a>, check out <a href=\"/gulmarg-ski-resort\" className=\"text-brand hover:underline font-semibold\">Gulmarg trails</a>, and view our <a href=\"/packages\" className=\"text-brand hover:underline font-semibold\">active tour packages</a>."
+            ]
+      }
+],
   },
   {
     slug: "goecha-la-trek",
@@ -1007,6 +1109,14 @@ export const packagesData: PackageItem[] = [
                 "description": "Drive down to Bagdogra Airport or NJP station for your journey home."
           }
     ],
+      extraContent: [
+      {
+            "heading": "Goecha La Trek & Kangchenjunga High Pass Notes",
+            "paragraphs": [
+                  "The Goecha La trek is Sikkim's premier high-altitude adventure, trekking 90 km round-trip from the historical trailhead of Yuksom through dense rhododendron sanctuaries to Viewpoint 1 at 4,940 m beneath Kangchenjunga. Rated moderate to difficult, this expedition requires proper acclimatization at Dzongri and Thansing. The best time for treks following this Goecha La trek itinerary is spring (March to May) for blossoms or autumn (September to November) for mountain clarity. View our <a href=\"/destinations/sikkim\" className=\"text-brand hover:underline font-semibold\">Sikkim destination guide</a>, learn about <a href=\"/activities/trekking\" className=\"text-brand hover:underline font-semibold\">Himalayan trekking logistics</a>, or <a href=\"/contact\" className=\"text-brand hover:underline font-semibold\">book with our mountain desk</a>."
+            ]
+      }
+],
   },
   {
     slug: "dzongri-trek",
@@ -1075,6 +1185,15 @@ export const packagesData: PackageItem[] = [
                 "description": "Transfer from Yuksom to Bagdogra Airport or NJP station."
           }
     ],
+      extraContent: [
+      {
+            "heading": "Dzongri Trek Trail Highlights & Mountain Vistas",
+            "paragraphs": [
+                  "The Dzongri trek offers a shorter Himalayan expedition into the heart of West Sikkim, ascending 50 km from Yuksom through the mossy rainforests of Bakhim and Tshoka to the panoramic summit of Dzongri Top at 4,030 m. From the ridge, trekkers enjoy views of Kangchenjunga, Pandim, and Kabru.",
+                  "Rated moderate, this trail serves as an introduction to high-altitude Himalayan trekking. The best time for treks on this Dzongri trek itinerary is during the spring flowering season (March to May) and crisp autumn months (September to November). Check our <a href=\"/destinations/sikkim\" className=\"text-brand hover:underline font-semibold\">Sikkim travel information</a>, explore <a href=\"/activities/trekking\" className=\"text-brand hover:underline font-semibold\">Himalayan hiking trips</a>, and view all <a href=\"/packages\" className=\"text-brand hover:underline font-semibold\">mountain tour packages</a>."
+            ]
+      }
+],
   },
 ];
 

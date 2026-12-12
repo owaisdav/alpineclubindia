@@ -24,6 +24,21 @@ export const metadata: Metadata = {
     description:
       "Direct contact with Alpine Club India on Gulmarg Road. Call +91 8082111967 or email info@alpineclubindia.com for custom ski and trekking itineraries.",
     url: "/contact",
+    images: [
+      {
+        url: `${site.url}/images/hero/home-page-image.jpeg`,
+        width: 1600,
+        height: 900,
+        alt: "Contact Alpine Club India Gulmarg",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Contact Us | Gulmarg Mountain Office",
+    description:
+      "Direct contact with Alpine Club India on Gulmarg Road. Call +91 8082111967 or email info@alpineclubindia.com for custom ski and trekking itineraries.",
+    images: [`${site.url}/images/hero/home-page-image.jpeg`],
   },
 };
 

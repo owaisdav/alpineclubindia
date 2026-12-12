@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { Mountain, ShieldCheck, Compass, Snowflake, Calendar, AlertTriangle } from "lucide-react";
 import { PageHeader } from "@/components/shared/page-header";
 import { SectionHeading } from "@/components/shared/section-heading";
@@ -233,6 +234,19 @@ export default function SkiResortsInIndiaPage() {
                 Fat skis (110mm+ waist width with touring setups), splitboards, and a complete avalanche safety kit (transceiver, shovel, probe, and ABS airbag) are essential.
               </p>
             </div>
+          </div>
+
+          {/* Planning Resources & Regional Links */}
+          <div className="mt-12 rounded-2xl border border-neutral-200 bg-white p-6 sm:p-8 shadow-xs font-poppins text-sm leading-relaxed text-neutral-700 space-y-3">
+            <h3 className="font-heading text-base font-bold text-neutral-900">
+              Planning Your Himalayan Ski Trip
+            </h3>
+            <p>
+              For travelers comparing ski resorts in India, Gulmarg remains the premier choice for deep powder snow and the world&apos;s highest lift-served terrain on Mount Apharwat, while Auli and Solang provide scenic groomed slopes.
+            </p>
+            <p>
+              Explore our complete <Link href="/gulmarg-ski-resort" className="text-brand hover:underline font-semibold">Gulmarg Ski Resort guide</Link>, hire <Link href="/ski-guides" className="text-brand hover:underline font-semibold">certified ski guides</Link>, browse curated <Link href="/packages" className="text-brand hover:underline font-semibold">Himalayan ski packages</Link>, or <Link href="/contact" className="text-brand hover:underline font-semibold">contact our mountain desk</Link> to arrange equipment rentals and transfers.
+            </p>
           </div>
         </div>
       </section>

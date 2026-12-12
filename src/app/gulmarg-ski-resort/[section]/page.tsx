@@ -132,7 +132,17 @@ export async function generateMetadata({
     return { title: "Section Not Found" };
   }
 
-  const pageTitle = `${data.title} | Gulmarg`;
+  const sectionTitles: Record<string, string> = {
+    "about-gulmarg": "About Gulmarg Ski Resort | Gulmarg",
+    "backcountry-skiing": "Gulmarg Backcountry Skiing & Bowls | Alpine Club India",
+    "ski-touring": "Gulmarg Ski Touring Expeditions | Alpine Club India",
+    "ski-classes": "Gulmarg Ski Lessons & Instruction | Alpine Club India",
+  };
+
+  const pageTitle = sectionTitles[section] || `${data.title} | Gulmarg`;
+  const isAbsolute = section !== "about-gulmarg";
+  const titleObj = isAbsolute ? { absolute: pageTitle } : pageTitle;
+
   const sectionDescriptions: Record<string, string> = {
     "about-gulmarg":
       "Discover Gulmarg Ski Resort on Mt. Apharwat at 3,980m elevation. Experience the world's highest gondola, deep Himalayan powder, and guided ski tours.",
@@ -151,7 +161,7 @@ export async function generateMetadata({
       : `${data.subtitle} Plan your trip with certified mountain guides at Alpine Club India.`);
 
   return {
-    title: pageTitle,
+    title: titleObj,
     description: pageDesc,
     alternates: {
       canonical: `/gulmarg-ski-resort/${section}`,
@@ -245,6 +255,51 @@ export default async function ResortSectionPage({
               >
                 <Link href="/ski-guides">Meet Our Ski Guides</Link>
               </Button>
+            </div>
+
+            {/* Features & Key Highlights Section */}
+            {data.features && data.features.length > 0 && (
+              <div className="mt-12 pt-10 border-t border-neutral-200 space-y-6">
+                <h3 className="font-heading text-xl sm:text-2xl font-bold text-neutral-950">
+                  Key Features &amp; Mountain Terrain
+                </h3>
+                <div className="space-y-4 font-poppins text-base leading-relaxed text-neutral-600">
+                  {data.features.map((feature, fIdx) => (
+                    <p key={fIdx}>
+                      <strong className="text-neutral-900 font-semibold">{feature}.</strong> Exploring these elements across Mount Apharwat gives riders a deep appreciation of the terrain, snowpack stability, and high-altitude Himalayan environment.
+                    </p>
+                  ))}
+                </div>
+              </div>
+            )}
+
+            {/* Recommendations & Safety Guidance Section */}
+            {data.recommendations && data.recommendations.length > 0 && (
+              <div className="mt-10 pt-10 border-t border-neutral-200 space-y-6">
+                <h3 className="font-heading text-xl sm:text-2xl font-bold text-neutral-950">
+                  Safety Recommendations &amp; Mountain Protocols
+                </h3>
+                <div className="space-y-4 font-poppins text-base leading-relaxed text-neutral-600">
+                  {data.recommendations.map((rec, rIdx) => (
+                    <p key={rIdx}>
+                      <strong className="text-neutral-900 font-semibold">{rec}.</strong> Following these guidelines ensures responsible winter exploration while keeping you and your group safe in backcountry and lift-served areas alike.
+                    </p>
+                  ))}
+                </div>
+              </div>
+            )}
+
+            {/* Regional Resources & Internal Links */}
+            <div className="mt-10 pt-10 border-t border-neutral-200 space-y-4 font-poppins text-sm leading-relaxed text-neutral-600">
+              <h3 className="font-heading text-base font-bold text-neutral-950">
+                Explore More of Gulmarg Ski Resort
+              </h3>
+              <p>
+                Plan your complete winter trip by browsing our guide to <Link href="/gulmarg-ski-resort/about-gulmarg" className="text-brand hover:underline font-semibold">About Gulmarg</Link>, exploring untracked bowls with <Link href="/gulmarg-ski-resort/backcountry-skiing" className="text-brand hover:underline font-semibold">backcountry skiing</Link>, discovering human-powered ascents on <Link href="/gulmarg-ski-resort/ski-touring" className="text-brand hover:underline font-semibold">ski touring expeditions</Link>, or booking certified instruction through <Link href="/gulmarg-ski-resort/ski-classes" className="text-brand hover:underline font-semibold">ski classes and lessons</Link>.
+              </p>
+              <p>
+                For private guiding services, hire our <Link href="/ski-guides" className="text-brand hover:underline font-semibold">certified ski guides</Link>, view all-inclusive <Link href="/packages" className="text-brand hover:underline font-semibold">Gulmarg ski packages</Link>, or <Link href="/contact" className="text-brand hover:underline font-semibold">contact our local mountain office</Link>.
+              </p>
             </div>
           </div>
         </div>

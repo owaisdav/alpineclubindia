@@ -18,6 +18,21 @@ export const metadata: Metadata = {
     description:
       "Alpine Club India is a team of passionate mountain and ski guides coming together in different seasons to create unforgettable Himalayan adventures.",
     url: "/about",
+    images: [
+      {
+        url: `${site.url}/images/hero/home-page-image.jpeg`,
+        width: 1600,
+        height: 900,
+        alt: "About Alpine Club India",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "About Us | Mountain & Ski Guides",
+    description:
+      "Alpine Club India is a team of passionate mountain and ski guides coming together in different seasons to create unforgettable Himalayan adventures.",
+    images: [`${site.url}/images/hero/home-page-image.jpeg`],
   },
 };
 
@@ -76,6 +91,9 @@ export default function AboutPage() {
             </p>
             <p>
               Whether you&apos;re an experienced mountaineer, a passionate skier, or someone discovering the mountains for the first time, Alpine Club India welcomes you to explore, experience, and connect with the mountains.
+            </p>
+            <p>
+              Alpine Club India was previously known as Gulmarg Guides Agency, continuing our long-standing dedication to Himalayan mountain guiding, backcountry ski leadership, and authentic alpine adventures.
             </p>
           </div>
         </div>

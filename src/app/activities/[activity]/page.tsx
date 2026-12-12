@@ -19,6 +19,10 @@ interface ActivityDetail {
   highlights: string[];
   gearNeeded: string[];
   destinationFilter: string;
+  extraContent?: {
+    heading: string;
+    paragraphs: string[];
+  }[];
 }
 
 const activityData: Record<string, ActivityDetail> = {
@@ -47,6 +51,16 @@ const activityData: Record<string, ActivityDetail> = {
       "UV400 Category 3/4 alpine sunglasses",
     ],
     destinationFilter: "sikkim",
+    extraContent: [
+      {
+        heading: "Himalayan Trekking Expeditions & Route Planning",
+        paragraphs: [
+          `Himalayan trekking expeditions with Alpine Club India span premier mountain routes across Kashmir, Ladakh, and Sikkim. Trekking in the Himalayas requires careful preparation, structured acclimatization schedules, and experienced mountain guides who understand changing weather patterns and high-altitude trail conditions. From the alpine lakes of Kashmir to the stark high-desert trails of Ladakh and the sacred ridges beneath Kangchenjunga in Sikkim, each region offers distinct geographical features, varied trail difficulty, and unique cultural encounters.`,
+          `Our certified mountain leaders manage comprehensive expedition logistics including wilderness camps, porters, pack horses, nutritious mountain meals, pulse oximeters, and emergency medical kits. Travelers should consult a doctor and acclimatise properly before undertaking strenuous multi-day high passes. Proper gear including broken-in high-ankle waterproof boots, four-season sleeping bags, thermal base layers, and UV400 alpine sunglasses are vital for safety across varying temperatures.`,
+          `Plan your journey by exploring our <a href="/packages" className="text-brand hover:underline font-semibold">Himalayan tour packages</a>, read our comprehensive <a href="/destinations/kashmir" className="text-brand hover:underline font-semibold">Kashmir destination guide</a>, discover trans-Himalayan trails in our <a href="/destinations/ladakh" className="text-brand hover:underline font-semibold">Ladakh trekking region</a>, or check our <a href="/destinations/sikkim" className="text-brand hover:underline font-semibold">Sikkim mountain guide</a>. You can also <a href="/contact" className="text-brand hover:underline font-semibold">contact our mountain desk</a> to customize private departures.`
+        ]
+      }
+    ]
   },
   hiking: {
     title: "Hiking",
@@ -71,6 +85,16 @@ const activityData: Record<string, ActivityDetail> = {
       "Camera or smartphone with extra power bank",
     ],
     destinationFilter: "kashmir",
+    extraContent: [
+      {
+        heading: "Alpine Day Hiking & Gentle Trail Adventures",
+        paragraphs: [
+          `Alpine hiking in the Indian Himalayas provides the perfect gateway for nature lovers, families, and outdoor enthusiasts who want to experience the grandeur of the mountains on well-marked day trails without committing to strenuous high-pass expeditions. Guided day hikes allow walkers to explore pine-scented valleys, cascading mountain streams, pastoral shepherd meadows, and panoramic ridges while returning to comfortable lodge or hotel accommodations each evening.`,
+          `Key hiking regions across Kashmir, Ladakh, and Sikkim feature diverse terrain tailored to different fitness levels. In Kashmir, gentle meadow walks connect Aru to Lidderwat in Pahalgam, the wildflower slopes of Khilanmarg above Gulmarg, and the foot of Thajiwas Glacier in Sonamarg. In Ladakh, the lower Sham Valley offers culturally rich day hikes through tranquil apricot orchards and ancient whitewashed villages. In Sikkim, historic forest paths around Yuksom lead through mossy rainforests to centuries-old Buddhist monasteries.`,
+          `Preparation for day hiking requires comfortable trail shoes with sturdy grip, a lightweight daypack, windproof layers, sun protection, and plenty of water. Plan your hiking itinerary alongside our <a href="/destinations/kashmir" className="text-brand hover:underline font-semibold">Kashmir travel guide</a>, explore winter options with <a href="/activities/winter-hiking" className="text-brand hover:underline font-semibold">guided winter snow hiking</a>, check our complete <a href="/packages" className="text-brand hover:underline font-semibold">Himalayan hiking packages</a>, or <a href="/contact" className="text-brand hover:underline font-semibold">contact our local guides</a> for personalized day walk recommendations.`
+        ]
+      }
+    ]
   },
   "winter-hiking": {
     title: "Winter Snow Hiking & Snowshoeing",
@@ -95,6 +119,16 @@ const activityData: Record<string, ActivityDetail> = {
       "Snow goggles or polarized sunglasses",
     ],
     destinationFilter: "gulmarg",
+    extraContent: [
+      {
+        heading: "Guided Winter Snowshoeing & Frozen Trail Safety",
+        paragraphs: [
+          `Winter hiking and guided snowshoeing in Gulmarg and the Kashmir valley open up a magical sub-zero wilderness accessible to non-skiers and winter walking enthusiasts. When heavy winter storms blanket Mount Apharwat and the Pir Panjal range in deep maritime-dry snow, walking with modern snowshoes distributes your weight evenly, allowing effortless flotation over deep powder drifts without sinking into the snowpack.`,
+          `Accompanied by certified local mountain guides, winter hikers explore serene snow-covered pine forests, frozen stream valleys, and scenic ridge viewpoints well away from avalanche terrain. Popular routes include the gentle winter walk through Tangmarg pine woods to the Gulmarg plateau, scenic snowshoe loops around the Kongdoori alpine meadow beneath Phase 1 of the gondola, and day excursions to the dramatic frozen waterfall at Drang with its colossal hanging icicle formations.`,
+          `Every winter outing prioritizes cold-weather safety, windproof insulated clothing, waterproof boots, thermal layers, and expert local trail selection. Combine your snowshoe adventure with a visit to <a href="/gulmarg-ski-resort" className="text-brand hover:underline font-semibold">Gulmarg Ski Resort</a>, hire private instruction through our <a href="/ski-guides" className="text-brand hover:underline font-semibold">certified ski guides</a>, view winter departures among our <a href="/packages" className="text-brand hover:underline font-semibold">guided winter packages</a>, or <a href="/contact" className="text-brand hover:underline font-semibold">message our mountain desk</a> to arrange snowshoe rentals and guided walks.`
+        ]
+      }
+    ]
   },
   expeditions: {
     title: "Trans-Himalayan Expeditions & Safaris",
@@ -119,6 +153,16 @@ const activityData: Record<string, ActivityDetail> = {
       "Personal medical kit and hydration bladder",
     ],
     destinationFilter: "ladakh",
+    extraContent: [
+      {
+        heading: "Trans-Himalayan Overland Routes & High-Altitude Logistics",
+        paragraphs: [
+          `Trans-Himalayan overland expeditions and high-pass mountain safaris represent the pinnacle of adventure travel across Ladakh, Zanskar, and Kashmir. Crossing the highest motorable passes in the world requires specialized logistical coordination, high-clearance expedition vehicles, backup mechanical support, and seasoned local drivers and wilderness leaders who understand high-altitude road conditions and remote mountain environments.`,
+          `Overland routes take adventurers through stark trans-Himalayan cold deserts, along the roaring Indus and Shyok rivers, and across iconic passes including Khardung La (17,582 ft) and Chang La (17,590 ft) into the Nubra Valley and the high saltwater shores of Pangong Tso and Tso Moriri. Expeditions beneath the giant 7,000-metre massifs of Nun and Kun in the Suru Valley and through the dramatic gorges of Zanskar offer raw exploration combined with ancient Tibetan Buddhist monastery culture.`,
+          `Because high-altitude travel involves sleeping at elevations above 3,500 metres, travelers should consult a doctor and acclimatise properly upon arrival in Leh. All our expedition departures include certified high-altitude safety support, oxygen cylinders, first aid kits, and vetted homestay or deluxe camp accommodations. Discover our comprehensive <a href="/destinations/ladakh" className="text-brand hover:underline font-semibold">Ladakh overland guide</a>, compare multi-day routes in our <a href="/packages" className="text-brand hover:underline font-semibold">Himalayan expedition packages</a>, or <a href="/contact" className="text-brand hover:underline font-semibold">contact our expedition planners</a>.`
+        ]
+      }
+    ]
   },
 };
 
@@ -133,7 +177,17 @@ export async function generateMetadata({
   const data = activityData[activity];
   if (!data) return { title: "Activity Not Found" };
 
-  const pageTitle = `${data.title} in the Himalayas`;
+  const activityTitles: Record<string, string> = {
+    trekking: "Trekking in the Himalayas",
+    hiking: "Alpine Hiking in the Himalayas",
+    "winter-hiking": "Winter Hiking & Snowshoeing in Gulmarg | Alpine Club India",
+    expeditions: "Trans-Himalayan Expeditions in Ladakh | Alpine Club India",
+  };
+
+  const pageTitle = activityTitles[activity] || `${data.title} in the Himalayas`;
+  const isAbsolute = activity === "winter-hiking" || activity === "expeditions";
+  const titleObj = isAbsolute ? { absolute: pageTitle } : pageTitle;
+
   const activityDescriptions: Record<string, string> = {
     trekking:
       "Explore guided Himalayan trekking expeditions across Kashmir, Ladakh, and Sikkim with Alpine Club India. Discover high passes, alpine lakes, and remote trails.",
@@ -152,7 +206,7 @@ export async function generateMetadata({
       : `${data.subtitle} Plan your Himalayan adventure with certified local guides at Alpine Club India.`);
 
   return {
-    title: pageTitle,
+    title: titleObj,
     description: pageDesc,
     alternates: { canonical: `/activities/${activity}` },
     openGraph: {
@@ -268,6 +322,26 @@ export default async function ActivityDetailPage({ params }: ActivityPageProps) 
           </div>
         </div>
       </section>
+
+      {/* Extra Content (Expedition Planning & Trail Logistics) */}
+      {data.extraContent && data.extraContent.length > 0 && (
+        <section className="py-16 sm:py-20 bg-neutral-50/70 border-t border-neutral-200">
+          <div className="mx-auto max-w-4xl px-5 sm:px-6">
+            {data.extraContent.map((section, sIdx) => (
+              <div key={sIdx} className="space-y-4">
+                <h2 className="font-heading text-2xl sm:text-3xl font-extrabold text-neutral-950">
+                  {section.heading}
+                </h2>
+                <div className="space-y-4 font-poppins text-base leading-relaxed text-neutral-600">
+                  {section.paragraphs.map((p, pIdx) => (
+                    <p key={pIdx} dangerouslySetInnerHTML={{ __html: p }} />
+                  ))}
+                </div>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
     </>
   );
 }

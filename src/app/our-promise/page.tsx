@@ -16,6 +16,21 @@ export const metadata: Metadata = {
     description:
       "We believe the greatest adventures begin with confidence. Responsible mountain practices, certified guiding, and an uncompromised commitment to safety.",
     url: "/our-promise",
+    images: [
+      {
+        url: `${site.url}/images/hero/home-page-image.jpeg`,
+        width: 1600,
+        height: 900,
+        alt: "Our Promise Alpine Club India",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Our Promise | Adventure & Safety",
+    description:
+      "We believe the greatest adventures begin with confidence. Responsible mountain practices, certified guiding, and an uncompromised commitment to safety.",
+    images: [`${site.url}/images/hero/home-page-image.jpeg`],
   },
 };
 
@@ -101,6 +116,35 @@ export default function OurPromisePage() {
                 sizes="(max-width: 1024px) 100vw, 50vw"
               />
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Core Principles & Safety Standards Detail */}
+      <section className="py-16 sm:py-20 bg-neutral-50/70 border-t border-neutral-200">
+        <div className="mx-auto max-w-4xl px-5 sm:px-6 space-y-8">
+          <div className="space-y-3">
+            <span className="font-heading text-xs font-bold uppercase tracking-widest text-brand">
+              The Alpine Club India Code
+            </span>
+            <h2 className="font-heading text-2xl sm:text-3xl font-extrabold text-neutral-950">
+              Our Safety Standards &amp; Guiding Commitments
+            </h2>
+          </div>
+
+          <div className="space-y-5 font-poppins text-base leading-relaxed text-neutral-700">
+            <p>
+              At Alpine Club India, our promise is rooted in the harsh, majestic realities of the Himalayas. Mountains command humility, preparation, and unwavering respect. We believe adventure should inspire confidence, not recklessness. Whether guiding backcountry skiers down the steep powder bowls of Mount Apharwat or leading trekkers across remote high passes in Ladakh, Kashmir, and Sikkim, every expedition is built around meticulous risk management, conservative decision-making, and high-altitude safety standards.
+            </p>
+            <p>
+              We never outsource your journey to third-party resellers or untrained handlers. Every route we operate is planned and led by local mountain guides who live in these valleys, understand seasonal weather windows, and hold high-altitude rescue and avalanche safety training. We equip our teams with comprehensive medical kits, emergency oxygen, satellite communication where permitted, and calibrated pulse oximeters to monitor acclimatization on multi-day itineraries.
+            </p>
+            <p>
+              Our commitment extends to the mountain environments and alpine communities that welcome us. We adhere strictly to leave-no-trace wilderness practices, carrying out all non-biodegradable waste from remote camps and supporting local village economies. From homestays in Zanskar and horsemen in Sonamarg to local ski instructors in Gulmarg, we ensure tourism directly benefits the people whose mountain homes we explore.
+            </p>
+            <p>
+              Explore our full story on our <Link href="/about" className="text-brand hover:underline font-semibold">About Us page</Link>, learn about our <Link href="/ski-guides" className="text-brand hover:underline font-semibold">certified ski guides</Link>, browse our guided <Link href="/packages" className="text-brand hover:underline font-semibold">Himalayan packages</Link>, explore the terrain at <Link href="/gulmarg-ski-resort" className="text-brand hover:underline font-semibold">Gulmarg Ski Resort</Link>, or <Link href="/contact" className="text-brand hover:underline font-semibold">contact our mountain team</Link> directly to discuss your upcoming journey.
+            </p>
           </div>
         </div>
       </section>

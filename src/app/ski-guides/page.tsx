@@ -172,6 +172,35 @@ export default function SkiGuidesPage() {
           </div>
         </div>
       </section>
+
+      {/* Comprehensive Guiding Details & Avalanche Protocol */}
+      <section className="py-16 sm:py-20 bg-neutral-50/70 border-t border-neutral-200">
+        <div className="mx-auto max-w-4xl px-5 sm:px-6 space-y-8">
+          <div className="space-y-3">
+            <span className="font-heading text-xs font-bold uppercase tracking-widest text-brand">
+              Professional Guiding Standards
+            </span>
+            <h2 className="font-heading text-2xl sm:text-3xl font-extrabold text-neutral-950">
+              Backcountry Ski Guiding on Mount Apharwat
+            </h2>
+          </div>
+
+          <div className="space-y-5 font-poppins text-base leading-relaxed text-neutral-700">
+            <p>
+              Certified ski guiding on Mount Apharwat in Gulmarg, Kashmir is available at $200 USD per day with Alpine Club India. Our local mountain leaders are born and raised in the Pir Panjal mountains, combining intimate geographical knowledge of secret powder stashes with technical avalanche safety certifications and rescue training. Navigating high alpine terrain at nearly 4,000 metres requires ongoing snowpack evaluation, wind slab assessment, and precise route choice to avoid terrain traps.
+            </p>
+            <p>
+              Each guided day begins with a morning snow safety briefing, transceiver battery check, and weather assessment before boarding the Gulmarg Gondola. Whether you are seeking untracked fall-line powder in the alpine bowls of Phase 2, steep chutes around Shark&apos;s Fin, or sheltered tree lines through Kongdoori and Baba Reshi on stormy days, your guide manages spacing, line selection, and emergency protocols. Guides also assist with local lift pass coordination and equipment fittings.
+            </p>
+            <p>
+              Beyond descent leadership, our ski guides prioritize acclimatization pacing, group communication, and environmental stewardship across the Kashmir Himalayas. Every participant is required to carry standard avalanche safety gear—beacon, probe, and metal shovel—which our guides inspect prior to departure.
+            </p>
+            <p>
+              Explore detailed mountain terrain on our <Link href="/gulmarg-ski-resort" className="text-brand hover:underline font-semibold">Gulmarg Ski Resort guide</Link>, read about off-piste options in our <Link href="/gulmarg-ski-resort/backcountry-skiing" className="text-brand hover:underline font-semibold">backcountry skiing notes</Link>, discover human-powered descents with <Link href="/gulmarg-ski-resort/ski-touring" className="text-brand hover:underline font-semibold">ski touring expeditions</Link>, compare all-inclusive <Link href="/packages" className="text-brand hover:underline font-semibold">Gulmarg ski packages</Link>, or <Link href="/contact" className="text-brand hover:underline font-semibold">contact our office</Link> to reserve private ski guides.
+            </p>
+          </div>
+        </div>
+      </section>
     </>
   );
 }

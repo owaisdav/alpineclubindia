@@ -399,6 +399,24 @@ export default async function PackageDetailPage({ params }: PackagePageProps) {
                 </div>
               </div>
             </div>
+
+            {/* Extra Content (Travel Planning & Regional Notes) */}
+            {pkg.extraContent && pkg.extraContent.length > 0 && (
+              <div className="rounded-2xl border border-neutral-200 bg-white p-6 sm:p-8 shadow-sm space-y-6">
+                {pkg.extraContent.map((section, sIdx) => (
+                  <div key={sIdx} className="space-y-4">
+                    <h2 className="font-heading text-xl sm:text-2xl font-bold uppercase tracking-tight text-neutral-900 border-b border-neutral-100 pb-4">
+                      {section.heading}
+                    </h2>
+                    <div className="space-y-3 font-poppins text-sm sm:text-base leading-relaxed text-neutral-700">
+                      {section.paragraphs.map((p, pIdx) => (
+                        <p key={pIdx} dangerouslySetInnerHTML={{ __html: p }} />
+                      ))}
+                    </div>
+                  </div>
+                ))}
+              </div>
+            )}
           </div>
 
           {/* Right Column (Sticky Booking & Action Card) */}

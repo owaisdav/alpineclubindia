@@ -170,6 +170,32 @@ export default function GulmargSkiResortPage() {
         </div>
       </section>
 
+      {/* Mountain Infrastructure & Season Overview */}
+      <section className="bg-neutral-50/70 py-16 sm:py-20 border-t border-neutral-200">
+        <div className="mx-auto max-w-4xl px-5 sm:px-6 space-y-8">
+          <SectionHeading
+            eyebrow="Mount Apharwat · 3,980m"
+            title="Gulmarg Ski Resort Terrain &amp; Infrastructure"
+            description="Understanding the mountain layout, gondola lift stages, and high-altitude powder conditions."
+          />
+
+          <div className="space-y-4 font-poppins text-base leading-relaxed text-neutral-700">
+            <p>
+              Gulmarg Ski Resort is perched on Mount Apharwat in the Pir Panjal range of the western Himalayas in Kashmir. Rising from the village base at 2,650 metres to the top gondola station at 3,980 metres, the resort features more than 1,330 vertical metres of skiable alpine terrain. The mountain receives consistent winter snowfall from December to April, creating deep, dry maritime powder renowned among freeriders worldwide.
+            </p>
+            <p>
+              The lift system is anchored by the two-stage Gulmarg Gondola. Stage 1 ascends from the village through protected Himalayan pine forests to the mid-station plateau at Kongdoori (3,050 metres). During winter storms and heavy snowfall, the dense forest glades below Kongdoori provide excellent tree-skiing lines with natural shelter and clear contrast. Stage 2 rises steeply above the tree line to the shoulder of Mount Apharwat at 3,980 metres, unlocking expansive alpine bowls, steep chutes, and ridgeline traverses.
+            </p>
+            <p>
+              Beyond the lift-accessed boundaries, the vast Himalayan backcountry unfolds. Popular off-piste descents include Mary&apos;s Shoulder, Shark&apos;s Fin, and long wilderness runs down into the historic village of Baba Reshi. Because terrain above Phase 1 is unpatrolled alpine backcountry, skiing with certified local guides and carrying full avalanche rescue gear—transceiver, probe, and shovel—is essential for safety.
+            </p>
+            <p>
+              Explore our in-depth guides to <Link href="/gulmarg-ski-resort/about-gulmarg" className="text-brand hover:underline font-semibold">About Gulmarg</Link>, untracked powder descents on <Link href="/gulmarg-ski-resort/backcountry-skiing" className="text-brand hover:underline font-semibold">backcountry skiing</Link>, remote ridge exploration with <Link href="/gulmarg-ski-resort/ski-touring" className="text-brand hover:underline font-semibold">ski touring</Link>, and professional instruction with <Link href="/gulmarg-ski-resort/ski-classes" className="text-brand hover:underline font-semibold">ski classes</Link>. For guided bookings, hire our <Link href="/ski-guides" className="text-brand hover:underline font-semibold">certified ski guides</Link> or view all <Link href="/packages" className="text-brand hover:underline font-semibold">Gulmarg ski packages</Link>.
+            </p>
+          </div>
+        </div>
+      </section>
+
       {/* Featured Ski Guiding Callout */}
       <section className="bg-white py-16 sm:py-20 text-center border-t border-neutral-200">
         <div className="mx-auto max-w-4xl px-5 sm:px-6">

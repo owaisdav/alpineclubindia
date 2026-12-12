@@ -375,6 +375,50 @@ export default async function DestinationPage({ params }: DestinationPageProps) 
         </div>
       </section>
 
+      {/* Seasonal Travel Planning & Mountain Timing */}
+      {destination.seasons && destination.seasons.length > 0 && slug !== "ladakh" && (
+        <section className="py-16 sm:py-20 bg-neutral-50/70 border-t border-neutral-200">
+          <div className="mx-auto max-w-4xl px-5 sm:px-6">
+            <SectionHeading
+              title={`Best Time for Travel in ${destination.name}`}
+              description={`Planning advice for trekking and skiing in ${destination.name} across the seasons.`}
+            />
+            <div className="mt-8 space-y-6">
+              {destination.seasons.map((season) => (
+                <div
+                  key={season.label}
+                  className="rounded-2xl border border-neutral-200 bg-white p-6 shadow-xs space-y-2"
+                >
+                  <div className="flex flex-wrap items-center justify-between gap-2 border-b border-neutral-100 pb-3">
+                    <h3 className="font-heading text-lg font-bold text-neutral-900">
+                      {season.label} ({season.months})
+                    </h3>
+                    <span className="font-heading text-xs font-semibold px-2.5 py-0.5 rounded-full bg-brand/10 text-brand">
+                      {season.verdict}
+                    </span>
+                  </div>
+                  <p className="font-poppins text-sm leading-relaxed text-neutral-600 pt-1">
+                    {season.summary}
+                  </p>
+                </div>
+              ))}
+            </div>
+
+            <div className="mt-8 rounded-2xl border border-neutral-200 bg-white p-6 shadow-xs font-poppins text-sm leading-relaxed text-neutral-700 space-y-3">
+              <h3 className="font-heading text-base font-bold text-neutral-900">
+                Recommended Trip Duration &amp; Activity Links
+              </h3>
+              <p>
+                For travelers planning trekking and skiing in {destination.name}, our mountain leaders recommend an ideal duration of {destination.idealDuration}. Best overall window: {destination.bestTime}.
+              </p>
+              <p>
+                Explore our curated <Link href="/packages" className="text-brand hover:underline font-semibold">{destination.name} tour packages</Link>, review active <Link href="/activities/trekking" className="text-brand hover:underline font-semibold">Himalayan trekking expeditions</Link>, learn about <Link href="/gulmarg-ski-resort" className="text-brand hover:underline font-semibold">Gulmarg Ski Resort</Link>, or <Link href="/contact" className="text-brand hover:underline font-semibold">contact our mountain guides</Link> to design a personalized itinerary.
+              </p>
+            </div>
+          </div>
+        </section>
+      )}
+
       {/* Direct Booking CTA */}
       <section className="bg-neutral-950 py-16 text-white text-center">
         <div className="mx-auto max-w-4xl px-5 sm:px-6">
