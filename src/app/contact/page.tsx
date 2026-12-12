@@ -2,12 +2,12 @@ import type { Metadata } from "next";
 import {
   Clock,
   ExternalLink,
-  Facebook,
   Mail,
   MapPin,
   MessageCircle,
   PhoneCall,
 } from "lucide-react";
+import { FacebookIcon } from "@/components/shared/facebook-icon";
 import { PageHeader } from "@/components/shared/page-header";
 import { SectionHeading } from "@/components/shared/section-heading";
 import { ContactForm } from "@/components/forms/contact-form";
@@ -173,9 +173,9 @@ export default function ContactPage() {
               <div className="flex items-start gap-3.5 rounded-2xl border border-border bg-card p-4 shadow-sm sm:gap-4 sm:p-5">
                 <span
                   aria-hidden="true"
-                  className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#1877F2] text-white shadow-xs"
+                  className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full shadow-xs"
                 >
-                  <Facebook className="h-5 w-5" />
+                  <FacebookIcon className="h-11 w-11" size={44} />
                 </span>
                 <div className="min-w-0 flex-1">
                   <h3 className="text-sm font-semibold text-foreground">Facebook</h3>

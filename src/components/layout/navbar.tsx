@@ -4,7 +4,8 @@ import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTitle, SheetTrigger } from "@/components/ui/sheet";
 import { mainNav, site, type NavItem } from "@/data/site";
 import { cn } from "@/lib/utils";
-import { ChevronDown, Calendar, Facebook } from "lucide-react";
+import { ChevronDown, Calendar } from "lucide-react";
+import { FacebookIcon } from "@/components/shared/facebook-icon";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState, useRef, useEffect, useSyncExternalStore } from "react";
@@ -346,7 +347,7 @@ export function Navbar() {
                       rel="noopener noreferrer"
                       className="flex h-11 w-full items-center justify-center gap-2.5 rounded-xl border border-neutral-200 bg-neutral-50 px-4 font-heading text-xs font-bold uppercase tracking-wider text-neutral-800 transition-colors hover:border-[#1877F2] hover:bg-[#1877F2]/5 hover:text-[#1877F2]"
                     >
-                      <Facebook className="h-4 w-4 text-[#1877F2]" />
+                      <FacebookIcon className="h-5 w-5 shrink-0" size={20} />
                       <span>Follow on Facebook</span>
                     </a>
                   </div>

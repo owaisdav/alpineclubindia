@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { Phone, Mail, MapPin, Facebook } from "lucide-react";
+import { Phone, Mail, MapPin } from "lucide-react";
+import { FacebookIcon } from "@/components/shared/facebook-icon";
 import { SiteLogo } from "./site-logo";
 import { site, quickLinksNav, skiAndHimalayasNav, activitiesNav } from "@/data/site";
 
@@ -22,9 +23,9 @@ export function Footer() {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Alpine Club India on Facebook"
-                className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#1877F2] text-white shadow-sm transition-all duration-200 hover:scale-110 hover:brightness-110"
+                className="flex h-9 w-9 items-center justify-center rounded-full shadow-sm transition-all duration-200 hover:scale-110 hover:brightness-110"
               >
-                <Facebook className="h-4 w-4" aria-hidden="true" />
+                <FacebookIcon className="h-9 w-9" size={36} />
               </a>
             </div>
           </div>

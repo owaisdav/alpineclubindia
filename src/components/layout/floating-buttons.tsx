@@ -2,26 +2,13 @@
 
 import { useSyncExternalStore, useState } from "react";
 import { ArrowUp, Phone, Calendar } from "lucide-react";
+import { FacebookIcon } from "@/components/shared/facebook-icon";
 import { WhatsAppIcon } from "@/components/shared/whatsapp-icon";
 import { site } from "@/data/site";
 import { cn } from "@/lib/utils";
 import { usePathname } from "next/navigation";
 import { DynamicItineraryModal } from "@/components/forms/dynamic-itinerary-modal";
 import { getItineraryContextByPath, openItineraryModal } from "@/data/itinerary-context";
-
-function FacebookIcon({ className }: { className?: string }) {
-  return (
-    <svg
-      xmlns="http://www.w3.org/2000/svg"
-      viewBox="0 0 320 512"
-      fill="currentColor"
-      aria-hidden="true"
-      className={className}
-    >
-      <path d="M279.14 288l14.22-92.66h-88.91v-60.13c0-25.35 12.42-50.06 52.24-50.06h40.42V6.26S260.43 0 225.36 0c-73.22 0-121.08 44.38-121.08 124.72v70.62H22.89V288h81.39v224h100.17V288z" />
-    </svg>
-  );
-}
 
 export function FloatingButtons() {
   const pathname = usePathname();
@@ -115,9 +102,9 @@ export function FloatingButtons() {
           target="_blank"
           rel="noopener noreferrer"
           aria-label="Alpine Club India on Facebook (opens in a new tab)"
-          className="hidden lg:flex group h-12 w-12 items-center justify-center rounded-full bg-[#1877F2] text-white shadow-xl shadow-black/25 transition-all duration-300 hover:brightness-110 hover:shadow-2xl hover:scale-110 focus-visible:outline-2 focus-visible:outline-offset-2 sm:h-13 sm:w-13"
+          className="hidden lg:flex group h-12 w-12 items-center justify-center rounded-full shadow-xl shadow-black/25 transition-all duration-300 hover:brightness-110 hover:shadow-2xl hover:scale-110 focus-visible:outline-2 focus-visible:outline-offset-2 sm:h-13 sm:w-13"
         >
-          <FacebookIcon className="h-5 w-5 text-white sm:h-5.5 sm:w-5.5" />
+          <FacebookIcon className="h-full w-full" size={52} />
         </a>
 
         {/* WhatsApp chat button */}
